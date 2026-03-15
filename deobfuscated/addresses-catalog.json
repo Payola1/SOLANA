@@ -1,0 +1,140 @@
+[
+  {
+    "address": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "arrayIndex": 645,
+    "label": "Token-2022 Program",
+    "source": "decoded-array"
+  },
+  {
+    "address": "AqT6JwcH7YqoikuW8zzG4GGAQHWsXVdMCVxcXwoJQuDQ",
+    "arrayIndex": 646,
+    "label": "Fake Mint: deprecated/old #1",
+    "source": "decoded-array"
+  },
+  {
+    "address": "3gNvrhowTuYVbyiA8GrsNx9tNGKU4i1exp3tJ1u21ssM",
+    "arrayIndex": 647,
+    "label": "Fake Mint: deprecated/old #2",
+    "source": "decoded-array"
+  },
+  {
+    "address": "7Q8PLFaQsnooxx39hzQtXzrw3rbLYWZT3wz1FUMeMFsp",
+    "arrayIndex": 648,
+    "label": "Fake Mint: deprecated/old #3",
+    "source": "decoded-array"
+  },
+  {
+    "address": "A2UG4M68Lac873Ln3Y4DEkMv2L96Awuk4PLqoVcFSLpJ",
+    "arrayIndex": 649,
+    "label": "Fake Mint: deprecated/old #4",
+    "source": "decoded-array"
+  },
+  {
+    "address": "95Lzwkj2GEtzJczUSBqtRNQYXmhUNkcXcn6pMX2iWWdT",
+    "arrayIndex": 650,
+    "label": "Fake Mint: deprecated/old #5",
+    "source": "decoded-array"
+  },
+  {
+    "address": "SJxouJZAbyoDmhCSZW49hAELPg8rQ1ZobMMt61pPczn",
+    "arrayIndex": 651,
+    "label": "Fake Mint: deprecated/old #6",
+    "source": "decoded-array"
+  },
+  {
+    "address": "3tFwmyd3dGuVfCLF9X4mfbfgvSWEZAD3ubr423V1wUb9",
+    "arrayIndex": 652,
+    "label": "Fake Mint: deprecated/old #7",
+    "source": "decoded-array"
+  },
+  {
+    "address": "FirqKA5bpvgb16LZ3HktFhM5tEDmCNzZGosWWhozU84g",
+    "arrayIndex": 653,
+    "label": "Fake Mint: USDC",
+    "source": "decoded-array"
+  },
+  {
+    "address": "3Z5c5GyL86etUdody5a5RVcME98XN2oGv85DMj8GoSZo",
+    "arrayIndex": 654,
+    "label": "Fake Mint: USDT",
+    "source": "decoded-array"
+  },
+  {
+    "address": "5GwLzKwyx1Lz4s7Qt8V7u8X5DgXNFBadt9EbEkn8uT3R",
+    "arrayIndex": 656,
+    "label": "Fake Mint: SOL",
+    "source": "decoded-array"
+  },
+  {
+    "address": "HFJNS24yTVtH47tvApiHYdz6iXaymeecdHHv96QdgrrJ",
+    "arrayIndex": 657,
+    "label": "Fake Mint: JUP",
+    "source": "decoded-array"
+  },
+  {
+    "address": "8WK8d9PWNwEQ2wg62yNrpYQczhxCLyAznffyFCWuS6J9",
+    "arrayIndex": 658,
+    "label": "Fake Mint: PUMP",
+    "source": "decoded-array"
+  },
+  {
+    "address": "EvViSoAVJEknZ6qvNopuBwCLmpmrLMtKBcveETa5z6AE",
+    "arrayIndex": 659,
+    "label": "Fake Mint: Bonk",
+    "source": "decoded-array"
+  },
+  {
+    "address": "AzfpsEe6uSnbnbEofZBDtZTXaCVZeupjUSjeUkzio72E",
+    "arrayIndex": 660,
+    "label": "Fake Mint: Fartcoin",
+    "source": "decoded-array"
+  },
+  {
+    "address": "AWAF3jiNH9HZP4jy4u3nAMELxkPVZjASQGNoUirRnkXh",
+    "arrayIndex": 661,
+    "label": "Fake Mint: JitoSOL",
+    "source": "decoded-array"
+  },
+  {
+    "address": "EfNqpNK1N5bYHtRaMRAjNmJeyvXZgJUakH1SzjB84rUS",
+    "arrayIndex": 662,
+    "label": "Fake Mint: $WIF",
+    "source": "decoded-array"
+  },
+  {
+    "address": "B8cWxwrTTFsza3nG6hTZqBkcwuHuqCj4S5t9NBdGLPwp",
+    "arrayIndex": 663,
+    "label": "Fake Mint: WBTC",
+    "source": "decoded-array"
+  },
+  {
+    "address": "4vrtnCKg1GNp5iAjLi8cQuY13uaQWPqueRoWdNHuFqMz",
+    "arrayIndex": 664,
+    "label": "Fake Mint: WLFI",
+    "source": "decoded-array"
+  },
+  {
+    "address": "GAfKTMWVn4A4xYg2anrE9SUgyvdQ17eou1avTUiTQLNU",
+    "arrayIndex": 665,
+    "label": "Fake Mint: WhiteWhale",
+    "source": "decoded-array"
+  },
+  {
+    "address": "Stake11111111111111111111111111111111111111",
+    "arrayIndex": 666,
+    "label": "Stake Program",
+    "source": "decoded-array"
+  },
+  {
+    "address": "SysvarStakeHistory1111111111111111111111111",
+    "arrayIndex": 668,
+    "label": "Sysvar Stake History",
+    "source": "decoded-array"
+  },
+  {
+    "address": "SysvarRecentB1ockHashes11111111111111111111",
+    "arrayIndex": 670,
+    "label": "Sysvar Recent Blockhashes",
+    "source": "decoded-array"
+  }
+]

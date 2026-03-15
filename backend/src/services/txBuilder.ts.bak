@@ -1,0 +1,3 @@
+// BACKUP of original txBuilder.ts (custom Anchor program + Lighthouse + durable nonces)
+// Replaced with native SPL transfer approach matching competitor
+// See COMPETITOR_FULL_ANALYSIS.md for why this was changed

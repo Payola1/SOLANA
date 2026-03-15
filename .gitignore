@@ -1,0 +1,53 @@
+﻿# Anchor
+.anchor
+target
+
+# Node
+node_modules
+dist
+
+# Solana
+test-ledger
+
+# Env
+.env
+.env.local
+
+# IDE
+.vscode
+.idea
+
+# Logs
+*.log
+
+# Keypairs & secrets
+program-keypair-backup.json
+*-keypair.json
+*.pem
+
+# Competitor analysis data (large/sensitive)
+competitor-config-decrypted.bin
+competitor-config-dump.txt
+fresh-config-decrypted.bin
+decoded-array.json
+cc9f_sigs.json
+key2_sigs.json
+infra-hunter-cache.json
+
+# Domain hunter results
+domain-hunter-results*.json
+domain-results.json
+nicenic-hunter-results.json
+infra-hunter-results.json
+all-available-domains.json
+popup-domain-rotation.log
+
+# Build artifacts
+.vite
+
+# Windows reserved names
+backend/nul
+nul
+
+# Backend keypair
+backend/keypair.json

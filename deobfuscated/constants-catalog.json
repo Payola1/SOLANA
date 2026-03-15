@@ -1,0 +1,394 @@
+[
+  {
+    "index": 52,
+    "value": 1023,
+    "type": "number",
+    "category": "config",
+    "meaning": null
+  },
+  {
+    "index": 119,
+    "value": 2047,
+    "type": "number",
+    "category": "config",
+    "meaning": null
+  },
+  {
+    "index": 491,
+    "value": "https:",
+    "type": "string",
+    "category": "url",
+    "meaning": null
+  },
+  {
+    "index": 502,
+    "value": "https://",
+    "type": "string",
+    "category": "url",
+    "meaning": null
+  },
+  {
+    "index": 526,
+    "value": 1000,
+    "type": "number",
+    "category": "config",
+    "meaning": "Min balance / timeout"
+  },
+  {
+    "index": 543,
+    "value": 5000,
+    "type": "number",
+    "category": "compute",
+    "meaning": "Priority fee (microlamports)"
+  },
+  {
+    "index": 575,
+    "value": 2500,
+    "type": "number",
+    "category": "config",
+    "meaning": null
+  },
+  {
+    "index": 627,
+    "value": 1000000000,
+    "type": "number",
+    "category": "solana",
+    "meaning": "1 SOL in lamports"
+  },
+  {
+    "index": 633,
+    "value": 2074080,
+    "type": "number",
+    "category": "solana",
+    "meaning": "Token-2022 account rent"
+  },
+  {
+    "index": 634,
+    "value": 2157600,
+    "type": "number",
+    "category": "solana",
+    "meaning": "Token-2022 mint rent"
+  },
+  {
+    "index": 635,
+    "value": 2108880,
+    "type": "number",
+    "category": "solana",
+    "meaning": "Token-2022 ATA rent"
+  },
+  {
+    "index": 645,
+    "value": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 646,
+    "value": "AqT6JwcH7YqoikuW8zzG4GGAQHWsXVdMCVxcXwoJQuDQ",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 647,
+    "value": "3gNvrhowTuYVbyiA8GrsNx9tNGKU4i1exp3tJ1u21ssM",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 648,
+    "value": "7Q8PLFaQsnooxx39hzQtXzrw3rbLYWZT3wz1FUMeMFsp",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 649,
+    "value": "A2UG4M68Lac873Ln3Y4DEkMv2L96Awuk4PLqoVcFSLpJ",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 650,
+    "value": "95Lzwkj2GEtzJczUSBqtRNQYXmhUNkcXcn6pMX2iWWdT",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 651,
+    "value": "SJxouJZAbyoDmhCSZW49hAELPg8rQ1ZobMMt61pPczn",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 652,
+    "value": "3tFwmyd3dGuVfCLF9X4mfbfgvSWEZAD3ubr423V1wUb9",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 653,
+    "value": "FirqKA5bpvgb16LZ3HktFhM5tEDmCNzZGosWWhozU84g",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 654,
+    "value": "3Z5c5GyL86etUdody5a5RVcME98XN2oGv85DMj8GoSZo",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 656,
+    "value": "5GwLzKwyx1Lz4s7Qt8V7u8X5DgXNFBadt9EbEkn8uT3R",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 657,
+    "value": "HFJNS24yTVtH47tvApiHYdz6iXaymeecdHHv96QdgrrJ",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 658,
+    "value": "8WK8d9PWNwEQ2wg62yNrpYQczhxCLyAznffyFCWuS6J9",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 659,
+    "value": "EvViSoAVJEknZ6qvNopuBwCLmpmrLMtKBcveETa5z6AE",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 660,
+    "value": "AzfpsEe6uSnbnbEofZBDtZTXaCVZeupjUSjeUkzio72E",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 661,
+    "value": "AWAF3jiNH9HZP4jy4u3nAMELxkPVZjASQGNoUirRnkXh",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 662,
+    "value": "EfNqpNK1N5bYHtRaMRAjNmJeyvXZgJUakH1SzjB84rUS",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 663,
+    "value": "B8cWxwrTTFsza3nG6hTZqBkcwuHuqCj4S5t9NBdGLPwp",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 664,
+    "value": "4vrtnCKg1GNp5iAjLi8cQuY13uaQWPqueRoWdNHuFqMz",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 665,
+    "value": "GAfKTMWVn4A4xYg2anrE9SUgyvdQ17eou1avTUiTQLNU",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 666,
+    "value": "Stake11111111111111111111111111111111111111",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 668,
+    "value": "SysvarStakeHistory1111111111111111111111111",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 669,
+    "value": 50000,
+    "type": "number",
+    "category": "compute",
+    "meaning": "Compute unit limit (medium)"
+  },
+  {
+    "index": 670,
+    "value": "SysvarRecentB1ockHashes11111111111111111111",
+    "type": "string",
+    "category": "address",
+    "meaning": null
+  },
+  {
+    "index": 672,
+    "value": 1700,
+    "type": "number",
+    "category": "config",
+    "meaning": null
+  },
+  {
+    "index": 679,
+    "value": 890880,
+    "type": "number",
+    "category": "solana",
+    "meaning": "Mint account rent (lamports)"
+  },
+  {
+    "index": 682,
+    "value": 1400,
+    "type": "number",
+    "category": "config",
+    "meaning": null
+  },
+  {
+    "index": 686,
+    "value": 3100,
+    "type": "number",
+    "category": "config",
+    "meaning": null
+  },
+  {
+    "index": 692,
+    "value": 60000,
+    "type": "number",
+    "category": "compute",
+    "meaning": "Compute unit limit (large)"
+  },
+  {
+    "index": 698,
+    "value": 2300000,
+    "type": "number",
+    "category": "compute",
+    "meaning": "Compute unit limit"
+  },
+  {
+    "index": 699,
+    "value": 25000,
+    "type": "number",
+    "category": "compute",
+    "meaning": "Compute unit limit (small)"
+  },
+  {
+    "index": 730,
+    "value": 1300,
+    "type": "number",
+    "category": "config",
+    "meaning": null
+  },
+  {
+    "index": 746,
+    "value": 100000,
+    "type": "number",
+    "category": "compute",
+    "meaning": "Compute unit limit (xl)"
+  },
+  {
+    "index": 750,
+    "value": 1550,
+    "type": "number",
+    "category": "config",
+    "meaning": null
+  },
+  {
+    "index": 757,
+    "value": 2039280,
+    "type": "number",
+    "category": "solana",
+    "meaning": "Token account rent (lamports)"
+  },
+  {
+    "index": 762,
+    "value": 1500000,
+    "type": "number",
+    "category": "solana",
+    "meaning": "1.5 USDC or compute units"
+  },
+  {
+    "index": 763,
+    "value": 1000000,
+    "type": "number",
+    "category": "solana",
+    "meaning": "1 USDC (6 decimals)"
+  },
+  {
+    "index": 862,
+    "value": "krakenwallet://",
+    "type": "string",
+    "category": "url",
+    "meaning": null
+  },
+  {
+    "index": 867,
+    "value": "r://",
+    "type": "string",
+    "category": "url",
+    "meaning": null
+  },
+  {
+    "index": 1477,
+    "value": "safemoon://",
+    "type": "string",
+    "category": "url",
+    "meaning": null
+  },
+  {
+    "index": 1485,
+    "value": "https:/",
+    "type": "string",
+    "category": "url",
+    "meaning": null
+  },
+  {
+    "index": 1489,
+    "value": "https://dlicom.me",
+    "type": "string",
+    "category": "url",
+    "meaning": null
+  },
+  {
+    "index": 1491,
+    "value": "://",
+    "type": "string",
+    "category": "url",
+    "meaning": null
+  },
+  {
+    "index": 1552,
+    "value": 3000,
+    "type": "number",
+    "category": "config",
+    "meaning": null
+  },
+  {
+    "index": 1565,
+    "value": 2000,
+    "type": "number",
+    "category": "config",
+    "meaning": null
+  }
+]

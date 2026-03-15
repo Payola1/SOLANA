@@ -1,0 +1,257 @@
+{
+  "_comment": "EXTRACTED FROM punchonsol.cc/kmno-lend competitor - comprehensive-appkit-extractor.js",
+  "_extractedDate": "2026-02-19",
+  
+  "modal": {
+    "maxWidth": "360px",
+    "borderRadius": "clamp(0px, 36px, 44px)",
+    "background": "#121313",
+    "boxShadow": "0 0 0 1px rgba(255, 255, 255, 0.05)"
+  },
+  
+  "header": {
+    "height": "64px",
+    "title": "Connect Wallet",
+    "titleTextTransform": "capitalize",
+    "titleFontSize": "16px",
+    "titleColor": "#e4e7e7"
+  },
+  
+  "listWalletButton": {
+    "_css": "button {column-gap:var(--wui-spacing-s);padding:7px var(--wui-spacing-l) 7px var(--wui-spacing-xs);width:100%;background-color:var(--wui-color-gray-glass-002);border-radius:var(--wui-border-radius-xs);color:var(--wui-color-fg-100)}",
+    "columnGap": "12px",
+    "padding": "7px 16px 7px 8px",
+    "width": "100%",
+    "background": "rgba(255, 255, 255, 0.02)",
+    "backgroundHover": "rgba(255, 255, 255, 0.05)",
+    "borderRadius": "16px",
+    "color": "#e4e7e7"
+  },
+  
+  "gridView": {
+    "_css": "wui-grid {height:400px;overflow:scroll;scrollbar-width:none;grid-auto-rows:min-content;grid-template-columns:repeat(auto-fill, 104px)}",
+    "height": "400px",
+    "overflow": "scroll",
+    "scrollbarWidth": "none",
+    "gridAutoRows": "min-content",
+    "gridTemplateColumns": "repeat(auto-fill, 104px)",
+    "gridTemplateColumnsMobile": "repeat(3, 1fr)",
+    "_note": "At max-width:350px uses repeat(2, 1fr)"
+  },
+  
+  "gridWalletButton": {
+    "_css": "width:104px;row-gap:var(--wui-spacing-xs);padding:var(--wui-spacing-s) var(--wui-spacing-0);background-color:var(--wui-color-gray-glass-002);border-radius:clamp(0px, var(--wui-border-radius-xs), 20px)",
+    "width": "104px",
+    "rowGap": "8px",
+    "padding": "12px 0",
+    "background": "rgba(255, 255, 255, 0.02)",
+    "backgroundHover": "rgba(255, 255, 255, 0.05)",
+    "borderRadius": "clamp(0px, 16px, 20px)",
+    "transition": "color 200ms cubic-bezier(0, 0, 0.55, 1), background-color 200ms cubic-bezier(0, 0, 0.55, 1), border-radius 200ms cubic-bezier(0, 0, 0.55, 1)"
+  },
+  
+  "searchInput": {
+    "padding": "12px 16px 12px 44px",
+    "background": "rgba(255, 255, 255, 0.02)",
+    "border": "1px solid rgba(255, 255, 255, 0.05)",
+    "borderFocus": "1px solid rgba(255, 255, 255, 0.1)",
+    "borderRadius": "20px",
+    "boxShadowFocus": "0 0 0 4px rgba(9, 136, 240, 0.4)",
+    "color": "#e4e7e7",
+    "placeholderColor": "#949e9e",
+    "fontSize": "16px"
+  },
+  
+  "tag": {
+    "_hostCSS": ":host {display:flex;justify-content:center;align-items:center;height:var(--wui-spacing-m);padding:0 var(--wui-spacing-3xs) !important;border-radius:var(--wui-border-radius-5xs)}",
+    "host": {
+      "display": "flex",
+      "justifyContent": "center",
+      "alignItems": "center",
+      "height": "14px",
+      "padding": "0 4px",
+      "borderRadius": "4px"
+    },
+    "variants": {
+      "success": {
+        "_comment": "INSTALLED tag",
+        "_css": "data-variant='success'] {column-gap:var(--wui-spacing-xxs);border:1px solid var(--wui-color-success-glass-010);background-color:var(--wui-color-success-glass-010);color:var(--wui-color-success-100)}",
+        "background": "#1f3a28",
+        "color": "#26d962",
+        "border": "1px solid rgba(38, 217, 98, 0.1)"
+      },
+      "main": {
+        "_comment": "POPULAR tag",
+        "_css": "data-variant='main'] {background-color:var(--wui-color-accent-100);color:var(--wui-color-inverse-100);border:none;box-shadow:inset 0 0 0 1px var(--wui-color-gray-glass-010)}",
+        "background": "hsla(231, 100%, 70%, 1)",
+        "color": "#ffffff",
+        "border": "none",
+        "boxShadow": "inset 0 0 0 1px rgba(255, 255, 255, 0.1)"
+      },
+      "shade": {
+        "_comment": "COUNT tag, secondary tags",
+        "_css": "data-variant='shade'] {background-color:var(--wui-color-gray-glass-010);color:var(--wui-color-fg-200)}",
+        "background": "rgba(255, 255, 255, 0.1)",
+        "color": "#949e9e"
+      }
+    },
+    "text": {
+      "fontSize": "10px",
+      "fontWeight": "600",
+      "textTransform": "uppercase",
+      "letterSpacing": "-0.16px"
+    }
+  },
+  
+  "walletImage": {
+    "sizes": {
+      "sm": "40px",
+      "md": "56px",
+      "lg": "80px"
+    },
+    "background": "rgba(255, 255, 255, 0.2)",
+    "border": "1px solid rgba(255, 255, 255, 0.1)",
+    "borderRadius": "inherit",
+    "_note": "Icon inside is typically 70% of container size"
+  },
+  
+  "allWalletsImage": {
+    "_comment": "2x2 grid of mini wallet icons",
+    "width": "40px",
+    "height": "40px",
+    "borderRadius": "12px",
+    "background": "rgba(255, 255, 255, 0.02)",
+    "gap": "2px",
+    "padding": "3.75px",
+    "childIconSize": "14px",
+    "childIconRadius": "4px"
+  },
+  
+  "colors": {
+    "dark": {
+      "modalBg": "#121313",
+      "bg100": "#141414",
+      "bg125": "#191a1a",
+      "bg150": "#1e1f1f",
+      "bg175": "#222525",
+      "bg200": "#272a2a",
+      "fg100": "#e4e7e7",
+      "fg125": "#d0d5d5",
+      "fg150": "#a8b1b1",
+      "fg200": "#949e9e",
+      "fg225": "#868f8f",
+      "fg250": "#788080",
+      "fg275": "#788181",
+      "fg300": "#6e7777",
+      "success100": "#26d962",
+      "success125": "#30a46b",
+      "successBg": "#1f3a28",
+      "accent100": "hsla(231, 100%, 70%, 1)",
+      "accent090": "hsla(231, 97%, 72%, 1)",
+      "inverse100": "#ffffff",
+      "error100": "#f25a67",
+      "grayGlass002": "rgba(255, 255, 255, 0.02)",
+      "grayGlass005": "rgba(255, 255, 255, 0.05)",
+      "grayGlass010": "rgba(255, 255, 255, 0.1)",
+      "grayGlass015": "rgba(255, 255, 255, 0.15)",
+      "grayGlass020": "rgba(255, 255, 255, 0.2)",
+      "overlay": "rgba(20, 20, 20, 0.8)"
+    }
+  },
+  
+  "spacing": {
+    "_note": "Based on 10px master size",
+    "0": "0px",
+    "4xs": "2px",
+    "3xs": "4px",
+    "xxs": "6px",
+    "2xs": "7px",
+    "xs": "8px",
+    "1xs": "10px",
+    "s": "12px",
+    "m": "14px",
+    "l": "16px",
+    "2l": "18px",
+    "xl": "20px",
+    "xxl": "24px",
+    "2xl": "32px",
+    "3xl": "40px"
+  },
+  
+  "borderRadius": {
+    "_note": "Based on 4px master size",
+    "5xs": "4px",
+    "4xs": "6px",
+    "3xs": "8px",
+    "xxs": "12px",
+    "xs": "16px",
+    "s": "20px",
+    "m": "28px",
+    "l": "36px",
+    "3xl": "80px"
+  },
+  
+  "typography": {
+    "fontFamily": "Inter, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif",
+    "fontSizeMaster": "10px",
+    "sizes": {
+      "mini": "8px",
+      "micro": "10px",
+      "tiny": "12px",
+      "small": "14px",
+      "paragraph": "16px",
+      "medium": "18px",
+      "large": "20px",
+      "title6": "22px",
+      "mediumTitle": "24px",
+      "2xl": "40px"
+    },
+    "weights": {
+      "light": 400,
+      "regular": 500,
+      "medium": 600,
+      "bold": 700
+    },
+    "letterSpacing": {
+      "mini": "-0.16px",
+      "micro": "-0.2px",
+      "tiny": "-0.48px",
+      "small": "-0.56px",
+      "paragraph": "-0.64px"
+    }
+  },
+  
+  "animations": {
+    "duration": {
+      "lg": "200ms",
+      "md": "150ms"
+    },
+    "easing": {
+      "easeOutPower1": "cubic-bezier(0, 0, 0.55, 1)",
+      "easeOutPower2": "cubic-bezier(0, 0, 0.22, 1)"
+    }
+  },
+  
+  "iconButton": {
+    "width": "28px",
+    "height": "28px",
+    "borderRadius": "16px",
+    "background": "transparent",
+    "backgroundHover": "rgba(255, 255, 255, 0.02)"
+  },
+  
+  "footer": {
+    "text": "UX by",
+    "logo": "reown",
+    "color": "#949e9e",
+    "fontSize": "12px"
+  },
+  
+  "walletListConfig": {
+    "_note": "How wallets are displayed on main view",
+    "popularTagCount": 2,
+    "totalWalletsBeforeAllWallets": 5,
+    "noTagWallets": [3, 4, 5],
+    "_logic": "installed ? ['success', 'installed'] : isPopular ? ['main', 'popular'] : ['', '']"
+  }
+}

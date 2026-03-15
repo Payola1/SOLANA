@@ -1,0 +1,1852 @@
+{
+  "rootWallet": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+  "analysisDate": "2026-02-15T11:36:06.319Z",
+  "depth": 3,
+  "summary": {
+    "totalWallets": 28,
+    "totalEdges": 93,
+    "totalVolume": 611.38,
+    "estimatedUSD": 61138,
+    "activeTimespan": "2025-12-26 to 2026-02-15",
+    "identifiedClusters": 1
+  },
+  "wallets": {
+    "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds": {
+      "address": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "type": "personal",
+      "totalIn": 51.163702928,
+      "totalOut": 115.79136939,
+      "balance": -64.62766646200001,
+      "txCount": 100,
+      "uniqueSenders": 9,
+      "uniqueReceivers": 3,
+      "firstSeen": "2026-02-08T17:55:34.000Z",
+      "lastSeen": "2026-02-14T23:01:00.000Z",
+      "inboundWallets": {
+        "GAY9JzQ6eHKjCcUpGU7v17Q1Yzhz7Y7Ni7fGySu5mNxK": 10.362262822999998,
+        "4Kt1fFguDAi41rJFim2thPKybrCfn9QqA2MBAmPgv7WV": 0.06618273,
+        "DGAvw3mrNHHjkV4UHrBK223to1dqWp6GEBH5iYJte1gx": 0.046539498,
+        "ARu4n5mFdZogZAravu7CcizaojWnS6oqka37gdLT5SZn": 0.315921545,
+        "Canz6KWqCf291RUhwyzF8rN5K6sU29t3syg1BJn7jYBX": 39.573293629000005,
+        "GCb4o3eppAf6Y1fEa5fSyzqdHnyMCSCofmNmbqBVxk2L": 0.29608848,
+        "EMgZoG8onuSgcGtpvQCDEYX4QvgUk6F2DzGMe1Ppf8xG": 0.200157589,
+        "HywihyWe73S6sgFfiTKL18mG11F84Us2PsxadMb8kCYU": 0.292293944,
+        "GnbU4FCD4pSRwqhQNWxjSFeQRdETTQdhGAZtkFmMWprz": 0.01096269
+      },
+      "outboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 36.39136939,
+        "GsfnwNY2ybvCejtoegfyam53botCr8zckJEgM6BYKnQF": 0.4,
+        "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ": 79
+      },
+      "flags": [],
+      "cluster": "cluster_0"
+    },
+    "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ": {
+      "address": "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ",
+      "type": "consolidator",
+      "totalIn": 202,
+      "totalOut": 57.87,
+      "balance": 144.13,
+      "txCount": 36,
+      "uniqueSenders": 2,
+      "uniqueReceivers": 3,
+      "firstSeen": "2026-02-08T17:42:38.000Z",
+      "lastSeen": "2026-02-13T13:57:38.000Z",
+      "inboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 18,
+        "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds": 184
+      },
+      "outboundWallets": {
+        "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD": 3.72,
+        "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox": 30,
+        "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv": 24.15
+      },
+      "flags": [
+        "FUND_ACCUMULATOR",
+        "HIGH_BALANCE"
+      ],
+      "cluster": "cluster_0"
+    },
+    "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox": {
+      "address": "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox",
+      "type": "personal",
+      "totalIn": 30,
+      "totalOut": 29.990000000000002,
+      "balance": 0.00999999999999801,
+      "txCount": 15,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 3,
+      "firstSeen": "2026-02-10T00:48:01.000Z",
+      "lastSeen": "2026-02-10T01:20:49.000Z",
+      "inboundWallets": {
+        "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ": 30
+      },
+      "outboundWallets": {
+        "HcDDZTvgegkHJpHbcWjHj41d27YE8ZidzpTxYJzH7TiC": 9.99,
+        "A2qePpGZmUm1Cj5Wuft232GZTFytmM12k5QfFPVJgfAj": 10,
+        "6DbRMTxRXS5Gt7U4w3zwMFqrthFWrWe5ZsFEywyjHEZ2": 10
+      },
+      "flags": [],
+      "cluster": "cluster_0"
+    },
+    "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv": {
+      "address": "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv",
+      "type": "layering",
+      "totalIn": 24.15,
+      "totalOut": 24.14,
+      "balance": 0.00999999999999801,
+      "txCount": 10,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 2,
+      "firstSeen": "2026-02-09T10:44:13.000Z",
+      "lastSeen": "2026-02-09T11:00:42.000Z",
+      "inboundWallets": {
+        "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ": 24.15
+      },
+      "outboundWallets": {
+        "5PX2Px6P1zYHMArtbqVPtAQtmNbkM96xtmtknMunAzeC": 14.14,
+        "J7SCwBH2xyU3jhrxqhKmJ45bqWC7KuYbPy8dBPKSKGpZ": 10
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "Canz6KWqCf291RUhwyzF8rN5K6sU29t3syg1BJn7jYBX": {
+      "address": "Canz6KWqCf291RUhwyzF8rN5K6sU29t3syg1BJn7jYBX",
+      "type": "personal",
+      "totalIn": 0,
+      "totalOut": 63.356490648000005,
+      "balance": -63.356490648000005,
+      "txCount": 10,
+      "uniqueSenders": 0,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-07T20:07:10.000Z",
+      "lastSeen": "2026-02-11T09:17:50.000Z",
+      "inboundWallets": {},
+      "outboundWallets": {
+        "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds": 63.356490648000005
+      },
+      "flags": [],
+      "cluster": "cluster_0"
+    },
+    "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": {
+      "address": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "type": "splitter",
+      "totalIn": 38.449418796,
+      "totalOut": 56.74648344,
+      "balance": -18.297064643999995,
+      "txCount": 100,
+      "uniqueSenders": 2,
+      "uniqueReceivers": 14,
+      "firstSeen": "2026-02-09T02:17:06.000Z",
+      "lastSeen": "2026-02-14T23:02:23.000Z",
+      "inboundWallets": {
+        "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds": 36.39136939,
+        "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA": 2.058049406
+      },
+      "outboundWallets": {
+        "3Atu9emwcFBU96HUG136E7a7yzEfDL7BXvhwxWN3Vp8Y": 5,
+        "6M2VSp5MEwnU7TBHRoGXbUothpvvnmT3XpyZiBvSaYpT": 1.48436844,
+        "F7XpBC1wzEua6FcxzkhCWTT5QnzVMg9Pxato7jk7QZ1u": 5,
+        "6SFFzQFpE6JhLmVvHACSaqQ5cgrBuvfw1Fg8ztZxnVYm": 2,
+        "HPWZSFYF8Q9PA9b6t5PkngMFUUuggbvkqniDLAoibycz": 5,
+        "3KkffhEd9HgJnTvgKiA91UL9Lm5QFCf1pfiqvzjr6XUz": 3,
+        "AMEKXKoJALcpyV5XHmuiJ4KFhSmYcPiJJ1EbMCCrV2BE": 4,
+        "8XmDqKBB5yzFctD7Kt9RhtSQvru4TRVPPFTidQxNtUzs": 0.637884,
+        "BBEdf6EMByiMNJrjLGH9pJzSe9z4NoMHoUrrmJWufxLe": 1,
+        "GdjskYbUbSGLeSMw3xC81LpnVY6ZDoRtsBBnzWr7c9Dz": 0.624231,
+        "7ApvktpXFGR3a5UvPysjGVK2jmnFS8XU8s6AitqjRcMF": 7,
+        "AuvR7hmquMgfdkbLRnodDFxn6y2JfabtnJAerZ5fWTds": 1,
+        "4SiwTtu5aPi26DuWwSHQJ29BJuZkDb3VoaiKrjF7yGsC": 3,
+        "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ": 18
+      },
+      "flags": [
+        "FUND_DISTRIBUTOR"
+      ],
+      "cluster": "cluster_0"
+    },
+    "5PX2Px6P1zYHMArtbqVPtAQtmNbkM96xtmtknMunAzeC": {
+      "address": "5PX2Px6P1zYHMArtbqVPtAQtmNbkM96xtmtknMunAzeC",
+      "type": "layering",
+      "totalIn": 14.14,
+      "totalOut": 14.14,
+      "balance": 0,
+      "txCount": 2,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-09T10:57:00.000Z",
+      "lastSeen": "2026-02-09T10:57:42.000Z",
+      "inboundWallets": {
+        "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv": 14.14
+      },
+      "outboundWallets": {
+        "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t": 14.14
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "A2qePpGZmUm1Cj5Wuft232GZTFytmM12k5QfFPVJgfAj": {
+      "address": "A2qePpGZmUm1Cj5Wuft232GZTFytmM12k5QfFPVJgfAj",
+      "type": "layering",
+      "totalIn": 10,
+      "totalOut": 10.000011,
+      "balance": -0.00001100000000064938,
+      "txCount": 4,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-10T01:06:24.000Z",
+      "lastSeen": "2026-02-10T01:09:59.000Z",
+      "inboundWallets": {
+        "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox": 10
+      },
+      "outboundWallets": {
+        "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t": 10.000011
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "6DbRMTxRXS5Gt7U4w3zwMFqrthFWrWe5ZsFEywyjHEZ2": {
+      "address": "6DbRMTxRXS5Gt7U4w3zwMFqrthFWrWe5ZsFEywyjHEZ2",
+      "type": "layering",
+      "totalIn": 10,
+      "totalOut": 10.00001,
+      "balance": -0.000009999999999621423,
+      "txCount": 3,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-10T01:01:30.000Z",
+      "lastSeen": "2026-02-10T01:03:05.000Z",
+      "inboundWallets": {
+        "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox": 10
+      },
+      "outboundWallets": {
+        "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t": 10.00001
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "J7SCwBH2xyU3jhrxqhKmJ45bqWC7KuYbPy8dBPKSKGpZ": {
+      "address": "J7SCwBH2xyU3jhrxqhKmJ45bqWC7KuYbPy8dBPKSKGpZ",
+      "type": "layering",
+      "totalIn": 10,
+      "totalOut": 10.00001,
+      "balance": -0.000009999999999621423,
+      "txCount": 3,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-09T10:46:33.000Z",
+      "lastSeen": "2026-02-09T10:48:12.000Z",
+      "inboundWallets": {
+        "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv": 10
+      },
+      "outboundWallets": {
+        "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t": 10.00001
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "HcDDZTvgegkHJpHbcWjHj41d27YE8ZidzpTxYJzH7TiC": {
+      "address": "HcDDZTvgegkHJpHbcWjHj41d27YE8ZidzpTxYJzH7TiC",
+      "type": "layering",
+      "totalIn": 9.99,
+      "totalOut": 9.99,
+      "balance": 0,
+      "txCount": 2,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-10T01:12:36.000Z",
+      "lastSeen": "2026-02-10T01:13:04.000Z",
+      "inboundWallets": {
+        "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox": 9.99
+      },
+      "outboundWallets": {
+        "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t": 9.99
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "7ApvktpXFGR3a5UvPysjGVK2jmnFS8XU8s6AitqjRcMF": {
+      "address": "7ApvktpXFGR3a5UvPysjGVK2jmnFS8XU8s6AitqjRcMF",
+      "type": "layering",
+      "totalIn": 7,
+      "totalOut": 6.98828714,
+      "balance": 0.01171286000000027,
+      "txCount": 5,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-11T10:44:16.000Z",
+      "lastSeen": "2026-02-11T10:45:04.000Z",
+      "inboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 7
+      },
+      "outboundWallets": {
+        "EH9isvi96YHKQ8h43NMVg8KcQWRHTtYqgibVqzPxxdvS": 6.98828714
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "GAY9JzQ6eHKjCcUpGU7v17Q1Yzhz7Y7Ni7fGySu5mNxK": {
+      "address": "GAY9JzQ6eHKjCcUpGU7v17Q1Yzhz7Y7Ni7fGySu5mNxK",
+      "type": "personal",
+      "totalIn": 1.062285755,
+      "totalOut": 16.807393868999995,
+      "balance": -15.745108113999995,
+      "txCount": 16,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-08T17:54:11.000Z",
+      "lastSeen": "2026-02-14T13:11:51.000Z",
+      "inboundWallets": {
+        "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds": 1.062285755
+      },
+      "outboundWallets": {
+        "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds": 16.807393868999995
+      },
+      "flags": [],
+      "cluster": "cluster_0"
+    },
+    "3Atu9emwcFBU96HUG136E7a7yzEfDL7BXvhwxWN3Vp8Y": {
+      "address": "3Atu9emwcFBU96HUG136E7a7yzEfDL7BXvhwxWN3Vp8Y",
+      "type": "layering",
+      "totalIn": 5,
+      "totalOut": 4.98707729,
+      "balance": 0.012922709999999782,
+      "txCount": 5,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-14T23:01:43.000Z",
+      "lastSeen": "2026-02-14T23:02:40.000Z",
+      "inboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 5
+      },
+      "outboundWallets": {
+        "JCaxR8tv2TaWLBuHaFdyaVmdGdqEMGW5fQvQkTfjDgYG": 4.98707729
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "F7XpBC1wzEua6FcxzkhCWTT5QnzVMg9Pxato7jk7QZ1u": {
+      "address": "F7XpBC1wzEua6FcxzkhCWTT5QnzVMg9Pxato7jk7QZ1u",
+      "type": "layering",
+      "totalIn": 5,
+      "totalOut": 4.988487148,
+      "balance": 0.011512852000000073,
+      "txCount": 5,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-14T12:57:40.000Z",
+      "lastSeen": "2026-02-14T12:58:25.000Z",
+      "inboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 5
+      },
+      "outboundWallets": {
+        "7uTT8Xi5RWXzy7h9XL244GRgEycDYDhLjr3ZyNdXi8pZ": 4.988487148
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "AMEKXKoJALcpyV5XHmuiJ4KFhSmYcPiJJ1EbMCCrV2BE": {
+      "address": "AMEKXKoJALcpyV5XHmuiJ4KFhSmYcPiJJ1EbMCCrV2BE",
+      "type": "layering",
+      "totalIn": 4,
+      "totalOut": 3.992367004,
+      "balance": 0.007632995999999892,
+      "txCount": 6,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-13T20:47:28.000Z",
+      "lastSeen": "2026-02-13T20:48:54.000Z",
+      "inboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 4
+      },
+      "outboundWallets": {
+        "7uTT8Xi5RWXzy7h9XL244GRgEycDYDhLjr3ZyNdXi8pZ": 3.992367004
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD": {
+      "address": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "type": "unknown",
+      "totalIn": 8.261249278000001,
+      "totalOut": 7.582023032,
+      "balance": 0.6792262460000007,
+      "txCount": 100,
+      "uniqueSenders": 5,
+      "uniqueReceivers": 8,
+      "firstSeen": "2026-02-05T14:07:08.000Z",
+      "lastSeen": "2026-02-14T13:30:06.000Z",
+      "inboundWallets": {
+        "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ": 3.72,
+        "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe": 3.85,
+        "AH72b5w7ULJUL1ENDLvfJnzmJZtbRHXbuKZjR7ftXUKP": 0.320693016,
+        "E8j6YEvkxzdYieymJt2AepEdQgR9HWuRW3m3hV6HfE3U": 0.271556262,
+        "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9": 0.099
+      },
+      "outboundWallets": {
+        "miyBB8t2TP2k1KGjaSBgtP98DPVcMuVdRqgPzTPnTv5": 0.15676643,
+        "AhuoEsKQGeZm2yNmS68FEVCGCNnAagaa8s7UuUxvxjPu": 2.7,
+        "66uksB3zNXdEoSG8FPLSQJ97vJtaMCGCqPgtiwtFVJXy": 4.15,
+        "J8HhEyjH7CsMeLzRsHAgMAXmyoVxZZxxTYnuXmK3JaRP": 0.028829,
+        "2vRzzExN7fWfMFQLED3fE31NkJY3HD6BLZWt2JuDiTCL": 0.244657327,
+        "CgrQNLTpbearYgLD36GNAqK1LEhdyMJH4idPPci7KYby": 0.075847327,
+        "H717ERYpETgiuzup1aTEcq2Uv34pG38BcEFAqefvgLG9": 0.105922948,
+        "A4vB2UGavE2sTRnqvxKHRD6cxxst1USgA8yseJ5wqMx2": 0.12
+      },
+      "flags": [],
+      "cluster": "cluster_0"
+    },
+    "66uksB3zNXdEoSG8FPLSQJ97vJtaMCGCqPgtiwtFVJXy": {
+      "address": "66uksB3zNXdEoSG8FPLSQJ97vJtaMCGCqPgtiwtFVJXy",
+      "type": "layering",
+      "totalIn": 4.15,
+      "totalOut": 4.15,
+      "balance": 0,
+      "txCount": 2,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-13T06:39:29.000Z",
+      "lastSeen": "2026-02-13T06:39:42.000Z",
+      "inboundWallets": {
+        "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD": 4.15
+      },
+      "outboundWallets": {
+        "HWjmoUNYckccg9Qrwi43JTzBcGcM1nbdAtATf9GXmz16": 4.15
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe": {
+      "address": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "type": "splitter",
+      "totalIn": 77.29674778399999,
+      "totalOut": 139.96258000699996,
+      "balance": -62.66583222299997,
+      "txCount": 100,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 17,
+      "firstSeen": "2026-02-13T06:43:20.000Z",
+      "lastSeen": "2026-02-15T09:37:28.000Z",
+      "inboundWallets": {
+        "DkGQHx1BBKQtr9pMyZgY3XZVGKjvgch6xr1Zuz2r2VJp": 77.29674778399999
+      },
+      "outboundWallets": {
+        "4AV2Qzp3N4c9RfzyEbNZs2wqWfW4EwKnnxFAZCndvfGh": 139,
+        "axmWxBPqgRmcBN2cV12quqaQzsk16SazVXq8397KFKu": 0.02,
+        "BfFX9rUm8qTZiZjmeq9BktWVTNuG3YWMc5AvkrCKJike": 0.027204221,
+        "axmMdWvgEnN3NFrxMfTqUURzj9NLhZL2DkHkWCdgiFV": 0.04,
+        "5vPNE6VFyXmCmzmWotdxmRk57LEWiXxuAfZL3hKbi2LH": 0.07350672,
+        "axm2JQY1FKEktAwgXWqjGYkkWsWPfwKzgbnGVt5kiP4": 0.03,
+        "2ApLdwLrGayEmxgpLX9BTR47Q2QprfMg5SpjrLeaK8s7": 0.166056325,
+        "axmhpocX3hU7nT7KtsLBzNBR1Ur3HtU22Q5P313FREY": 0.03,
+        "HkJYryz2BNeMQfuuSWDYktWt5fZLV26eK6nqu7EJycoG": 0.050105027,
+        "3Tu1Y9aNveLFN4WTAwnAwXL6tbUp5MMe3RxyybG4jTAS": 0.089618473,
+        "axmD4LFJopAcbRKCKsrrmovCZZzmKQCMEfs5qEXj8dG": 0.02,
+        "axmYVq9b1ABYqtyizMtyfJppPTPxZGXPLctB3hV6W5b": 0.01,
+        "EqGzowSp6cKAsMSRyyrFTaBxnZEVeNY81LC18YFy8Cx9": 0.155402885,
+        "ECDrSz47nXihe5kyK4oWEePPsPi9qz6u5d6Fa2sDj3uM": 0.08221467800000001,
+        "axmQTWU68qZ4fuG7zzkCXCBmxxeHVZrNrLkgxEFCbRv": 0.03,
+        "3PvqoztjnRxaAiFmLuEfqZkU4GSbjUareks8S2xCZaTa": 0.128471678,
+        "axmFmfqQwZGEUZeF3i3MqbRCDiGPfshtbdoBjk41k88": 0.01
+      },
+      "flags": [
+        "FUND_DISTRIBUTOR"
+      ],
+      "cluster": "cluster_1"
+    },
+    "3KkffhEd9HgJnTvgKiA91UL9Lm5QFCf1pfiqvzjr6XUz": {
+      "address": "3KkffhEd9HgJnTvgKiA91UL9Lm5QFCf1pfiqvzjr6XUz",
+      "type": "layering",
+      "totalIn": 3,
+      "totalOut": 2.992467004,
+      "balance": 0.007532996000000125,
+      "txCount": 6,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-13T22:28:47.000Z",
+      "lastSeen": "2026-02-13T22:29:23.000Z",
+      "inboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 3
+      },
+      "outboundWallets": {
+        "gasZT2bpe7mxu5wMgQbvry84vok5CuF2huCEokyC3qh": 2.992467004
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "4SiwTtu5aPi26DuWwSHQJ29BJuZkDb3VoaiKrjF7yGsC": {
+      "address": "4SiwTtu5aPi26DuWwSHQJ29BJuZkDb3VoaiKrjF7yGsC",
+      "type": "layering",
+      "totalIn": 3,
+      "totalOut": 2.992467004,
+      "balance": 0.007532996000000125,
+      "txCount": 4,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-10T21:24:17.000Z",
+      "lastSeen": "2026-02-10T22:51:48.000Z",
+      "inboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 3
+      },
+      "outboundWallets": {
+        "gasZT2bpe7mxu5wMgQbvry84vok5CuF2huCEokyC3qh": 2.992467004
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "AhuoEsKQGeZm2yNmS68FEVCGCNnAagaa8s7UuUxvxjPu": {
+      "address": "AhuoEsKQGeZm2yNmS68FEVCGCNnAagaa8s7UuUxvxjPu",
+      "type": "layering",
+      "totalIn": 2.7,
+      "totalOut": 2.699805,
+      "balance": 0.00019500000000016726,
+      "txCount": 3,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-13T13:48:11.000Z",
+      "lastSeen": "2026-02-13T13:49:26.000Z",
+      "inboundWallets": {
+        "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD": 2.7
+      },
+      "outboundWallets": {
+        "5ndLnEYqSFiA5yUFHo6LVZ1eWc6Rhh11K5CfJNkoHEPs": 2.699805
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA": {
+      "address": "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA",
+      "type": "splitter",
+      "totalIn": 7,
+      "totalOut": 7.095478246,
+      "balance": -0.09547824599999988,
+      "txCount": 100,
+      "uniqueSenders": 2,
+      "uniqueReceivers": 8,
+      "firstSeen": "2026-01-12T22:16:57.000Z",
+      "lastSeen": "2026-02-10T21:23:33.000Z",
+      "inboundWallets": {
+        "ABNL41SwMLVRaCq6okEWsWyvLwm56nazUNwMrTHgmuyf": 2,
+        "2hXC79BFRZhFK2XpS2t2jj37gquYibPNVLCHefQZbGjx": 5
+      },
+      "outboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 2.058049406,
+        "9itbxfSNbz8PgPhPE8eBPNnkBGCJKE5ueq4kZCYc4mog": 1,
+        "G5xcXuUFM8PgM4SV5T9v5bRCpr3LrPWdX7SbLLsenaWB": 1,
+        "DZfdcdz6TLroH7UY2toBp1V6ksaY8AGDtSUB1UFxbh1m": 0.5,
+        "AbxTXi71BjRsAYNbEsbcgRPpQcddtqyDBDa6sGHNYXkp": 0.5,
+        "CxzWr5zBTZAiKa3dVA7aBSpvEJDZz4tFUtqK3YodSrbD": 2,
+        "2by1AKL96Ntbm3vfpm45VVNw2ygRuGDnvn4T3AJg9Wc8": 0.020313,
+        "44nH93nmMajAoY4ds3yk9uZ1pzUWfa1WVCJgAhFEZA4R": 0.01711584
+      },
+      "flags": [
+        "FUND_DISTRIBUTOR"
+      ],
+      "cluster": "cluster_0"
+    },
+    "6M2VSp5MEwnU7TBHRoGXbUothpvvnmT3XpyZiBvSaYpT": {
+      "address": "6M2VSp5MEwnU7TBHRoGXbUothpvvnmT3XpyZiBvSaYpT",
+      "type": "layering",
+      "totalIn": 1.48436844,
+      "totalOut": 1.48448844,
+      "balance": -0.00012000000000012001,
+      "txCount": 5,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-14T23:01:35.000Z",
+      "lastSeen": "2026-02-14T23:03:15.000Z",
+      "inboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 1.48436844
+      },
+      "outboundWallets": {
+        "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t": 1.48448844
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "BBEdf6EMByiMNJrjLGH9pJzSe9z4NoMHoUrrmJWufxLe": {
+      "address": "BBEdf6EMByiMNJrjLGH9pJzSe9z4NoMHoUrrmJWufxLe",
+      "type": "consolidator",
+      "totalIn": 80.27228525,
+      "totalOut": 1.689748105,
+      "balance": 78.58253714499999,
+      "txCount": 27,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2025-12-26T08:58:04.000Z",
+      "lastSeen": "2026-02-11T17:01:48.000Z",
+      "inboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 80.27228525
+      },
+      "outboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 1.689748105
+      },
+      "flags": [
+        "FUND_ACCUMULATOR"
+      ],
+      "cluster": "cluster_0"
+    },
+    "AuvR7hmquMgfdkbLRnodDFxn6y2JfabtnJAerZ5fWTds": {
+      "address": "AuvR7hmquMgfdkbLRnodDFxn6y2JfabtnJAerZ5fWTds",
+      "type": "layering",
+      "totalIn": 1,
+      "totalOut": 0.992657005,
+      "balance": 0.007342995000000019,
+      "txCount": 6,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-10T22:44:35.000Z",
+      "lastSeen": "2026-02-10T22:48:39.000Z",
+      "inboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 1
+      },
+      "outboundWallets": {
+        "3tJ67qa2GDfvv2wcMYNUfN5QBZrFpTwcU8ASZKMvCTVU": 0.992657005
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "8XmDqKBB5yzFctD7Kt9RhtSQvru4TRVPPFTidQxNtUzs": {
+      "address": "8XmDqKBB5yzFctD7Kt9RhtSQvru4TRVPPFTidQxNtUzs",
+      "type": "layering",
+      "totalIn": 0.637884,
+      "totalOut": 0.637879,
+      "balance": 0.000005000000000032756,
+      "txCount": 2,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-11T20:35:43.000Z",
+      "lastSeen": "2026-02-11T20:36:36.000Z",
+      "inboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 0.637884
+      },
+      "outboundWallets": {
+        "2A1EAqWjVjXDG1cEWBSWhKaq3Sh5pb7yCbGViMrPLJZs": 0.637879
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    },
+    "GdjskYbUbSGLeSMw3xC81LpnVY6ZDoRtsBBnzWr7c9Dz": {
+      "address": "GdjskYbUbSGLeSMw3xC81LpnVY6ZDoRtsBBnzWr7c9Dz",
+      "type": "layering",
+      "totalIn": 0.624231,
+      "totalOut": 0.624226,
+      "balance": 0.000005000000000032756,
+      "txCount": 2,
+      "uniqueSenders": 1,
+      "uniqueReceivers": 1,
+      "firstSeen": "2026-02-11T12:53:45.000Z",
+      "lastSeen": "2026-02-11T12:54:33.000Z",
+      "inboundWallets": {
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS": 0.624231
+      },
+      "outboundWallets": {
+        "2A1EAqWjVjXDG1cEWBSWhKaq3Sh5pb7yCbGViMrPLJZs": 0.624226
+      },
+      "flags": [
+        "PASS_THROUGH"
+      ],
+      "cluster": "cluster_0"
+    }
+  },
+  "edges": [
+    {
+      "from": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "to": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "totalSol": 72.78273878,
+      "txCount": 6,
+      "firstTx": "2026-02-11T10:42:16.000Z",
+      "lastTx": "2026-02-14T23:01:00.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "GAY9JzQ6eHKjCcUpGU7v17Q1Yzhz7Y7Ni7fGySu5mNxK",
+      "to": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "totalSol": 27.169656692000004,
+      "txCount": 23,
+      "firstTx": "2026-02-08T17:54:11.000Z",
+      "lastTx": "2026-02-14T13:11:51.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "4Kt1fFguDAi41rJFim2thPKybrCfn9QqA2MBAmPgv7WV",
+      "to": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "totalSol": 0.06618273,
+      "txCount": 1,
+      "firstTx": "2026-02-14T13:03:33.000Z",
+      "lastTx": "2026-02-14T13:03:33.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "to": "GsfnwNY2ybvCejtoegfyam53botCr8zckJEgM6BYKnQF",
+      "totalSol": 0.4,
+      "txCount": 1,
+      "firstTx": "2026-02-11T18:25:31.000Z",
+      "lastTx": "2026-02-11T18:25:31.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "DGAvw3mrNHHjkV4UHrBK223to1dqWp6GEBH5iYJte1gx",
+      "to": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "totalSol": 0.046539498,
+      "txCount": 1,
+      "firstTx": "2026-02-11T13:57:11.000Z",
+      "lastTx": "2026-02-11T13:57:11.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "ARu4n5mFdZogZAravu7CcizaojWnS6oqka37gdLT5SZn",
+      "to": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "totalSol": 0.315921545,
+      "txCount": 1,
+      "firstTx": "2026-02-11T13:28:05.000Z",
+      "lastTx": "2026-02-11T13:28:05.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "Canz6KWqCf291RUhwyzF8rN5K6sU29t3syg1BJn7jYBX",
+      "to": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "totalSol": 102.929784277,
+      "txCount": 15,
+      "firstTx": "2026-02-07T20:07:10.000Z",
+      "lastTx": "2026-02-11T09:17:50.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "GCb4o3eppAf6Y1fEa5fSyzqdHnyMCSCofmNmbqBVxk2L",
+      "to": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "totalSol": 0.29608848,
+      "txCount": 1,
+      "firstTx": "2026-02-11T08:22:37.000Z",
+      "lastTx": "2026-02-11T08:22:37.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "EMgZoG8onuSgcGtpvQCDEYX4QvgUk6F2DzGMe1Ppf8xG",
+      "to": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "totalSol": 0.200157589,
+      "txCount": 1,
+      "firstTx": "2026-02-10T17:38:56.000Z",
+      "lastTx": "2026-02-10T17:38:56.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "HywihyWe73S6sgFfiTKL18mG11F84Us2PsxadMb8kCYU",
+      "to": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "totalSol": 0.292293944,
+      "txCount": 1,
+      "firstTx": "2026-02-10T11:35:43.000Z",
+      "lastTx": "2026-02-10T11:35:43.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "to": "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ",
+      "totalSol": 263,
+      "txCount": 6,
+      "firstTx": "2026-02-08T17:42:38.000Z",
+      "lastTx": "2026-02-09T10:23:57.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "GnbU4FCD4pSRwqhQNWxjSFeQRdETTQdhGAZtkFmMWprz",
+      "to": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "totalSol": 0.01096269,
+      "txCount": 1,
+      "firstTx": "2026-02-08T20:15:16.000Z",
+      "lastTx": "2026-02-08T20:15:16.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ",
+      "to": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "totalSol": 7.44,
+      "txCount": 2,
+      "firstTx": "2026-02-13T13:35:04.000Z",
+      "lastTx": "2026-02-13T13:35:04.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ",
+      "to": "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox",
+      "totalSol": 60,
+      "txCount": 2,
+      "firstTx": "2026-02-10T00:48:01.000Z",
+      "lastTx": "2026-02-10T00:48:01.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ",
+      "totalSol": 36,
+      "txCount": 2,
+      "firstTx": "2026-02-09T16:08:00.000Z",
+      "lastTx": "2026-02-09T16:08:00.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ",
+      "to": "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv",
+      "totalSol": 48.3,
+      "txCount": 2,
+      "firstTx": "2026-02-09T10:44:13.000Z",
+      "lastTx": "2026-02-09T10:44:13.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox",
+      "to": "HcDDZTvgegkHJpHbcWjHj41d27YE8ZidzpTxYJzH7TiC",
+      "totalSol": 19.98,
+      "txCount": 2,
+      "firstTx": "2026-02-10T01:12:36.000Z",
+      "lastTx": "2026-02-10T01:12:36.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox",
+      "to": "A2qePpGZmUm1Cj5Wuft232GZTFytmM12k5QfFPVJgfAj",
+      "totalSol": 20,
+      "txCount": 2,
+      "firstTx": "2026-02-10T01:06:24.000Z",
+      "lastTx": "2026-02-10T01:06:24.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox",
+      "to": "6DbRMTxRXS5Gt7U4w3zwMFqrthFWrWe5ZsFEywyjHEZ2",
+      "totalSol": 20,
+      "txCount": 2,
+      "firstTx": "2026-02-10T01:01:30.000Z",
+      "lastTx": "2026-02-10T01:01:30.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv",
+      "to": "5PX2Px6P1zYHMArtbqVPtAQtmNbkM96xtmtknMunAzeC",
+      "totalSol": 28.28,
+      "txCount": 2,
+      "firstTx": "2026-02-09T10:57:00.000Z",
+      "lastTx": "2026-02-09T10:57:00.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv",
+      "to": "J7SCwBH2xyU3jhrxqhKmJ45bqWC7KuYbPy8dBPKSKGpZ",
+      "totalSol": 20,
+      "txCount": 2,
+      "firstTx": "2026-02-09T10:46:33.000Z",
+      "lastTx": "2026-02-09T10:46:33.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "3Atu9emwcFBU96HUG136E7a7yzEfDL7BXvhwxWN3Vp8Y",
+      "totalSol": 10,
+      "txCount": 2,
+      "firstTx": "2026-02-14T23:01:43.000Z",
+      "lastTx": "2026-02-14T23:01:43.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "6M2VSp5MEwnU7TBHRoGXbUothpvvnmT3XpyZiBvSaYpT",
+      "totalSol": 2.96873688,
+      "txCount": 2,
+      "firstTx": "2026-02-14T23:01:35.000Z",
+      "lastTx": "2026-02-14T23:01:35.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "F7XpBC1wzEua6FcxzkhCWTT5QnzVMg9Pxato7jk7QZ1u",
+      "totalSol": 10,
+      "txCount": 2,
+      "firstTx": "2026-02-14T12:57:40.000Z",
+      "lastTx": "2026-02-14T12:57:40.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "6SFFzQFpE6JhLmVvHACSaqQ5cgrBuvfw1Fg8ztZxnVYm",
+      "totalSol": 2,
+      "txCount": 1,
+      "firstTx": "2026-02-14T00:49:31.000Z",
+      "lastTx": "2026-02-14T00:49:31.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "HPWZSFYF8Q9PA9b6t5PkngMFUUuggbvkqniDLAoibycz",
+      "totalSol": 5,
+      "txCount": 1,
+      "firstTx": "2026-02-14T00:43:58.000Z",
+      "lastTx": "2026-02-14T00:43:58.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "3KkffhEd9HgJnTvgKiA91UL9Lm5QFCf1pfiqvzjr6XUz",
+      "totalSol": 6,
+      "txCount": 2,
+      "firstTx": "2026-02-13T22:28:47.000Z",
+      "lastTx": "2026-02-13T22:28:47.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "AMEKXKoJALcpyV5XHmuiJ4KFhSmYcPiJJ1EbMCCrV2BE",
+      "totalSol": 8,
+      "txCount": 2,
+      "firstTx": "2026-02-13T20:47:28.000Z",
+      "lastTx": "2026-02-13T20:47:28.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "8XmDqKBB5yzFctD7Kt9RhtSQvru4TRVPPFTidQxNtUzs",
+      "totalSol": 1.275768,
+      "txCount": 2,
+      "firstTx": "2026-02-11T20:35:43.000Z",
+      "lastTx": "2026-02-11T20:35:43.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "BBEdf6EMByiMNJrjLGH9pJzSe9z4NoMHoUrrmJWufxLe",
+      "totalSol": 81.27228525,
+      "txCount": 26,
+      "firstTx": "2025-12-26T08:58:04.000Z",
+      "lastTx": "2026-02-11T17:01:48.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "GdjskYbUbSGLeSMw3xC81LpnVY6ZDoRtsBBnzWr7c9Dz",
+      "totalSol": 1.248462,
+      "txCount": 2,
+      "firstTx": "2026-02-11T12:53:45.000Z",
+      "lastTx": "2026-02-11T12:53:45.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "7ApvktpXFGR3a5UvPysjGVK2jmnFS8XU8s6AitqjRcMF",
+      "totalSol": 14,
+      "txCount": 2,
+      "firstTx": "2026-02-11T10:44:16.000Z",
+      "lastTx": "2026-02-11T10:44:16.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "AuvR7hmquMgfdkbLRnodDFxn6y2JfabtnJAerZ5fWTds",
+      "totalSol": 2,
+      "txCount": 2,
+      "firstTx": "2026-02-10T22:44:35.000Z",
+      "lastTx": "2026-02-10T22:44:35.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "to": "4SiwTtu5aPi26DuWwSHQJ29BJuZkDb3VoaiKrjF7yGsC",
+      "totalSol": 6,
+      "txCount": 2,
+      "firstTx": "2026-02-10T21:24:17.000Z",
+      "lastTx": "2026-02-10T21:24:17.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA",
+      "to": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "totalSol": 4.116098812,
+      "txCount": 2,
+      "firstTx": "2026-02-10T21:23:33.000Z",
+      "lastTx": "2026-02-10T21:23:33.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "5PX2Px6P1zYHMArtbqVPtAQtmNbkM96xtmtknMunAzeC",
+      "to": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
+      "totalSol": 14.14,
+      "txCount": 1,
+      "firstTx": "2026-02-09T10:57:42.000Z",
+      "lastTx": "2026-02-09T10:57:42.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "A2qePpGZmUm1Cj5Wuft232GZTFytmM12k5QfFPVJgfAj",
+      "to": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
+      "totalSol": 10.000011,
+      "txCount": 1,
+      "firstTx": "2026-02-10T01:09:59.000Z",
+      "lastTx": "2026-02-10T01:09:59.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "6DbRMTxRXS5Gt7U4w3zwMFqrthFWrWe5ZsFEywyjHEZ2",
+      "to": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
+      "totalSol": 10.00001,
+      "txCount": 1,
+      "firstTx": "2026-02-10T01:03:05.000Z",
+      "lastTx": "2026-02-10T01:03:05.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "J7SCwBH2xyU3jhrxqhKmJ45bqWC7KuYbPy8dBPKSKGpZ",
+      "to": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
+      "totalSol": 10.00001,
+      "txCount": 1,
+      "firstTx": "2026-02-09T10:48:12.000Z",
+      "lastTx": "2026-02-09T10:48:12.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "HcDDZTvgegkHJpHbcWjHj41d27YE8ZidzpTxYJzH7TiC",
+      "to": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
+      "totalSol": 9.99,
+      "txCount": 1,
+      "firstTx": "2026-02-10T01:13:04.000Z",
+      "lastTx": "2026-02-10T01:13:04.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "7ApvktpXFGR3a5UvPysjGVK2jmnFS8XU8s6AitqjRcMF",
+      "to": "EH9isvi96YHKQ8h43NMVg8KcQWRHTtYqgibVqzPxxdvS",
+      "totalSol": 6.98828714,
+      "txCount": 1,
+      "firstTx": "2026-02-11T10:45:01.000Z",
+      "lastTx": "2026-02-11T10:45:01.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "to": "GAY9JzQ6eHKjCcUpGU7v17Q1Yzhz7Y7Ni7fGySu5mNxK",
+      "totalSol": 1.062285755,
+      "txCount": 1,
+      "firstTx": "2026-02-08T17:54:20.000Z",
+      "lastTx": "2026-02-08T17:54:20.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "3Atu9emwcFBU96HUG136E7a7yzEfDL7BXvhwxWN3Vp8Y",
+      "to": "JCaxR8tv2TaWLBuHaFdyaVmdGdqEMGW5fQvQkTfjDgYG",
+      "totalSol": 4.98707729,
+      "txCount": 1,
+      "firstTx": "2026-02-14T23:02:38.000Z",
+      "lastTx": "2026-02-14T23:02:38.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "F7XpBC1wzEua6FcxzkhCWTT5QnzVMg9Pxato7jk7QZ1u",
+      "to": "7uTT8Xi5RWXzy7h9XL244GRgEycDYDhLjr3ZyNdXi8pZ",
+      "totalSol": 4.988487148,
+      "txCount": 1,
+      "firstTx": "2026-02-14T12:58:21.000Z",
+      "lastTx": "2026-02-14T12:58:21.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "AMEKXKoJALcpyV5XHmuiJ4KFhSmYcPiJJ1EbMCCrV2BE",
+      "to": "7uTT8Xi5RWXzy7h9XL244GRgEycDYDhLjr3ZyNdXi8pZ",
+      "totalSol": 3.992367004,
+      "txCount": 1,
+      "firstTx": "2026-02-13T20:48:02.000Z",
+      "lastTx": "2026-02-13T20:48:02.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "to": "miyBB8t2TP2k1KGjaSBgtP98DPVcMuVdRqgPzTPnTv5",
+      "totalSol": 0.15676643,
+      "txCount": 2,
+      "firstTx": "2026-02-13T13:40:55.000Z",
+      "lastTx": "2026-02-13T13:48:33.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "to": "AhuoEsKQGeZm2yNmS68FEVCGCNnAagaa8s7UuUxvxjPu",
+      "totalSol": 5.4,
+      "txCount": 2,
+      "firstTx": "2026-02-13T13:48:11.000Z",
+      "lastTx": "2026-02-13T13:48:11.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "to": "66uksB3zNXdEoSG8FPLSQJ97vJtaMCGCqPgtiwtFVJXy",
+      "totalSol": 8.3,
+      "txCount": 2,
+      "firstTx": "2026-02-13T06:39:29.000Z",
+      "lastTx": "2026-02-13T06:39:29.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "totalSol": 3.85,
+      "txCount": 1,
+      "firstTx": "2026-02-13T04:36:37.000Z",
+      "lastTx": "2026-02-13T04:36:37.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "AH72b5w7ULJUL1ENDLvfJnzmJZtbRHXbuKZjR7ftXUKP",
+      "to": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "totalSol": 0.320693016,
+      "txCount": 1,
+      "firstTx": "2026-02-12T18:01:34.000Z",
+      "lastTx": "2026-02-12T18:01:34.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "to": "J8HhEyjH7CsMeLzRsHAgMAXmyoVxZZxxTYnuXmK3JaRP",
+      "totalSol": 0.028829,
+      "txCount": 1,
+      "firstTx": "2026-02-08T16:20:32.000Z",
+      "lastTx": "2026-02-08T16:20:32.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "to": "2vRzzExN7fWfMFQLED3fE31NkJY3HD6BLZWt2JuDiTCL",
+      "totalSol": 0.244657327,
+      "txCount": 1,
+      "firstTx": "2026-02-08T15:16:01.000Z",
+      "lastTx": "2026-02-08T15:16:01.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "E8j6YEvkxzdYieymJt2AepEdQgR9HWuRW3m3hV6HfE3U",
+      "to": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "totalSol": 0.271556262,
+      "txCount": 1,
+      "firstTx": "2026-02-07T20:33:12.000Z",
+      "lastTx": "2026-02-07T20:33:12.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "to": "CgrQNLTpbearYgLD36GNAqK1LEhdyMJH4idPPci7KYby",
+      "totalSol": 0.075847327,
+      "txCount": 1,
+      "firstTx": "2026-02-07T12:19:20.000Z",
+      "lastTx": "2026-02-07T12:19:20.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "to": "H717ERYpETgiuzup1aTEcq2Uv34pG38BcEFAqefvgLG9",
+      "totalSol": 0.105922948,
+      "txCount": 1,
+      "firstTx": "2026-02-07T07:38:37.000Z",
+      "lastTx": "2026-02-07T07:38:37.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9",
+      "to": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "totalSol": 0.099,
+      "txCount": 1,
+      "firstTx": "2026-02-07T05:22:00.000Z",
+      "lastTx": "2026-02-07T05:22:00.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "to": "A4vB2UGavE2sTRnqvxKHRD6cxxst1USgA8yseJ5wqMx2",
+      "totalSol": 0.12,
+      "txCount": 1,
+      "firstTx": "2026-02-05T15:31:38.000Z",
+      "lastTx": "2026-02-05T15:31:38.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "66uksB3zNXdEoSG8FPLSQJ97vJtaMCGCqPgtiwtFVJXy",
+      "to": "HWjmoUNYckccg9Qrwi43JTzBcGcM1nbdAtATf9GXmz16",
+      "totalSol": 4.15,
+      "txCount": 1,
+      "firstTx": "2026-02-13T06:39:42.000Z",
+      "lastTx": "2026-02-13T06:39:42.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "4AV2Qzp3N4c9RfzyEbNZs2wqWfW4EwKnnxFAZCndvfGh",
+      "totalSol": 139,
+      "txCount": 9,
+      "firstTx": "2026-02-13T14:22:29.000Z",
+      "lastTx": "2026-02-15T09:37:28.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "axmWxBPqgRmcBN2cV12quqaQzsk16SazVXq8397KFKu",
+      "totalSol": 0.02,
+      "txCount": 2,
+      "firstTx": "2026-02-14T01:59:00.000Z",
+      "lastTx": "2026-02-15T05:46:47.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "BfFX9rUm8qTZiZjmeq9BktWVTNuG3YWMc5AvkrCKJike",
+      "totalSol": 0.027204221,
+      "txCount": 1,
+      "firstTx": "2026-02-15T05:46:47.000Z",
+      "lastTx": "2026-02-15T05:46:47.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "DkGQHx1BBKQtr9pMyZgY3XZVGKjvgch6xr1Zuz2r2VJp",
+      "to": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "totalSol": 77.29674778399999,
+      "txCount": 19,
+      "firstTx": "2026-02-13T06:57:51.000Z",
+      "lastTx": "2026-02-15T05:46:47.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "axmMdWvgEnN3NFrxMfTqUURzj9NLhZL2DkHkWCdgiFV",
+      "totalSol": 0.04,
+      "txCount": 4,
+      "firstTx": "2026-02-13T14:22:45.000Z",
+      "lastTx": "2026-02-15T03:33:54.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "5vPNE6VFyXmCmzmWotdxmRk57LEWiXxuAfZL3hKbi2LH",
+      "totalSol": 0.07350672,
+      "txCount": 2,
+      "firstTx": "2026-02-14T06:50:37.000Z",
+      "lastTx": "2026-02-15T03:33:54.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "axm2JQY1FKEktAwgXWqjGYkkWsWPfwKzgbnGVt5kiP4",
+      "totalSol": 0.03,
+      "txCount": 3,
+      "firstTx": "2026-02-13T06:57:51.000Z",
+      "lastTx": "2026-02-15T03:33:45.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "2ApLdwLrGayEmxgpLX9BTR47Q2QprfMg5SpjrLeaK8s7",
+      "totalSol": 0.166056325,
+      "txCount": 4,
+      "firstTx": "2026-02-13T14:20:59.000Z",
+      "lastTx": "2026-02-15T03:33:45.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "axmhpocX3hU7nT7KtsLBzNBR1Ur3HtU22Q5P313FREY",
+      "totalSol": 0.03,
+      "txCount": 3,
+      "firstTx": "2026-02-13T16:54:14.000Z",
+      "lastTx": "2026-02-14T15:24:16.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "HkJYryz2BNeMQfuuSWDYktWt5fZLV26eK6nqu7EJycoG",
+      "totalSol": 0.050105027,
+      "txCount": 1,
+      "firstTx": "2026-02-14T15:24:16.000Z",
+      "lastTx": "2026-02-14T15:24:16.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "3Tu1Y9aNveLFN4WTAwnAwXL6tbUp5MMe3RxyybG4jTAS",
+      "totalSol": 0.089618473,
+      "txCount": 2,
+      "firstTx": "2026-02-13T14:22:45.000Z",
+      "lastTx": "2026-02-14T06:50:51.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "axmD4LFJopAcbRKCKsrrmovCZZzmKQCMEfs5qEXj8dG",
+      "totalSol": 0.02,
+      "txCount": 2,
+      "firstTx": "2026-02-13T08:04:47.000Z",
+      "lastTx": "2026-02-14T06:50:37.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "axmYVq9b1ABYqtyizMtyfJppPTPxZGXPLctB3hV6W5b",
+      "totalSol": 0.01,
+      "txCount": 1,
+      "firstTx": "2026-02-14T04:47:30.000Z",
+      "lastTx": "2026-02-14T04:47:30.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "EqGzowSp6cKAsMSRyyrFTaBxnZEVeNY81LC18YFy8Cx9",
+      "totalSol": 0.155402885,
+      "txCount": 3,
+      "firstTx": "2026-02-13T08:04:47.000Z",
+      "lastTx": "2026-02-14T04:47:30.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "ECDrSz47nXihe5kyK4oWEePPsPi9qz6u5d6Fa2sDj3uM",
+      "totalSol": 0.08221467800000001,
+      "txCount": 2,
+      "firstTx": "2026-02-14T01:59:22.000Z",
+      "lastTx": "2026-02-14T04:47:27.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "axmQTWU68qZ4fuG7zzkCXCBmxxeHVZrNrLkgxEFCbRv",
+      "totalSol": 0.03,
+      "txCount": 3,
+      "firstTx": "2026-02-13T14:20:59.000Z",
+      "lastTx": "2026-02-14T01:59:22.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "3PvqoztjnRxaAiFmLuEfqZkU4GSbjUareks8S2xCZaTa",
+      "totalSol": 0.128471678,
+      "txCount": 4,
+      "firstTx": "2026-02-13T06:57:51.000Z",
+      "lastTx": "2026-02-13T16:54:14.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+      "to": "axmFmfqQwZGEUZeF3i3MqbRCDiGPfshtbdoBjk41k88",
+      "totalSol": 0.01,
+      "txCount": 1,
+      "firstTx": "2026-02-13T06:58:02.000Z",
+      "lastTx": "2026-02-13T06:58:02.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "3KkffhEd9HgJnTvgKiA91UL9Lm5QFCf1pfiqvzjr6XUz",
+      "to": "gasZT2bpe7mxu5wMgQbvry84vok5CuF2huCEokyC3qh",
+      "totalSol": 2.992467004,
+      "txCount": 1,
+      "firstTx": "2026-02-13T22:29:22.000Z",
+      "lastTx": "2026-02-13T22:29:22.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "4SiwTtu5aPi26DuWwSHQJ29BJuZkDb3VoaiKrjF7yGsC",
+      "to": "gasZT2bpe7mxu5wMgQbvry84vok5CuF2huCEokyC3qh",
+      "totalSol": 2.992467004,
+      "txCount": 1,
+      "firstTx": "2026-02-10T21:24:51.000Z",
+      "lastTx": "2026-02-10T21:24:51.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "AhuoEsKQGeZm2yNmS68FEVCGCNnAagaa8s7UuUxvxjPu",
+      "to": "5ndLnEYqSFiA5yUFHo6LVZ1eWc6Rhh11K5CfJNkoHEPs",
+      "totalSol": 2.699805,
+      "txCount": 1,
+      "firstTx": "2026-02-13T13:49:26.000Z",
+      "lastTx": "2026-02-13T13:49:26.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "ABNL41SwMLVRaCq6okEWsWyvLwm56nazUNwMrTHgmuyf",
+      "to": "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA",
+      "totalSol": 2,
+      "txCount": 1,
+      "firstTx": "2026-02-01T03:11:08.000Z",
+      "lastTx": "2026-02-01T03:11:08.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA",
+      "to": "9itbxfSNbz8PgPhPE8eBPNnkBGCJKE5ueq4kZCYc4mog",
+      "totalSol": 1,
+      "txCount": 1,
+      "firstTx": "2026-01-27T18:24:40.000Z",
+      "lastTx": "2026-01-27T18:24:40.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA",
+      "to": "G5xcXuUFM8PgM4SV5T9v5bRCpr3LrPWdX7SbLLsenaWB",
+      "totalSol": 1,
+      "txCount": 1,
+      "firstTx": "2026-01-27T18:22:17.000Z",
+      "lastTx": "2026-01-27T18:22:17.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA",
+      "to": "DZfdcdz6TLroH7UY2toBp1V6ksaY8AGDtSUB1UFxbh1m",
+      "totalSol": 0.5,
+      "txCount": 1,
+      "firstTx": "2026-01-27T18:21:45.000Z",
+      "lastTx": "2026-01-27T18:21:45.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA",
+      "to": "AbxTXi71BjRsAYNbEsbcgRPpQcddtqyDBDa6sGHNYXkp",
+      "totalSol": 0.5,
+      "txCount": 1,
+      "firstTx": "2026-01-27T14:37:49.000Z",
+      "lastTx": "2026-01-27T14:37:49.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA",
+      "to": "CxzWr5zBTZAiKa3dVA7aBSpvEJDZz4tFUtqK3YodSrbD",
+      "totalSol": 2,
+      "txCount": 1,
+      "firstTx": "2026-01-27T14:27:17.000Z",
+      "lastTx": "2026-01-27T14:27:17.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "2hXC79BFRZhFK2XpS2t2jj37gquYibPNVLCHefQZbGjx",
+      "to": "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA",
+      "totalSol": 5,
+      "txCount": 1,
+      "firstTx": "2026-01-27T14:26:43.000Z",
+      "lastTx": "2026-01-27T14:26:43.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA",
+      "to": "2by1AKL96Ntbm3vfpm45VVNw2ygRuGDnvn4T3AJg9Wc8",
+      "totalSol": 0.020313,
+      "txCount": 1,
+      "firstTx": "2026-01-23T19:52:24.000Z",
+      "lastTx": "2026-01-23T19:52:24.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA",
+      "to": "44nH93nmMajAoY4ds3yk9uZ1pzUWfa1WVCJgAhFEZA4R",
+      "totalSol": 0.01711584,
+      "txCount": 1,
+      "firstTx": "2026-01-15T20:25:05.000Z",
+      "lastTx": "2026-01-15T20:25:05.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "6M2VSp5MEwnU7TBHRoGXbUothpvvnmT3XpyZiBvSaYpT",
+      "to": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
+      "totalSol": 1.48448844,
+      "txCount": 1,
+      "firstTx": "2026-02-14T23:03:15.000Z",
+      "lastTx": "2026-02-14T23:03:15.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "BBEdf6EMByiMNJrjLGH9pJzSe9z4NoMHoUrrmJWufxLe",
+      "to": "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "totalSol": 1.689748105,
+      "txCount": 3,
+      "firstTx": "2026-01-06T20:03:27.000Z",
+      "lastTx": "2026-01-12T19:06:44.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "AuvR7hmquMgfdkbLRnodDFxn6y2JfabtnJAerZ5fWTds",
+      "to": "3tJ67qa2GDfvv2wcMYNUfN5QBZrFpTwcU8ASZKMvCTVU",
+      "totalSol": 0.992657005,
+      "txCount": 1,
+      "firstTx": "2026-02-10T22:45:13.000Z",
+      "lastTx": "2026-02-10T22:45:13.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "8XmDqKBB5yzFctD7Kt9RhtSQvru4TRVPPFTidQxNtUzs",
+      "to": "2A1EAqWjVjXDG1cEWBSWhKaq3Sh5pb7yCbGViMrPLJZs",
+      "totalSol": 0.637879,
+      "txCount": 1,
+      "firstTx": "2026-02-11T20:36:36.000Z",
+      "lastTx": "2026-02-11T20:36:36.000Z",
+      "direction": "source"
+    },
+    {
+      "from": "GdjskYbUbSGLeSMw3xC81LpnVY6ZDoRtsBBnzWr7c9Dz",
+      "to": "2A1EAqWjVjXDG1cEWBSWhKaq3Sh5pb7yCbGViMrPLJZs",
+      "totalSol": 0.624226,
+      "txCount": 1,
+      "firstTx": "2026-02-11T12:54:33.000Z",
+      "lastTx": "2026-02-11T12:54:33.000Z",
+      "direction": "source"
+    }
+  ],
+  "patterns": [
+    {
+      "type": "LAYERING",
+      "confidence": 0.85,
+      "description": "Funds pass through multiple intermediate wallets to obscure origin",
+      "wallets": [
+        "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv",
+        "5PX2Px6P1zYHMArtbqVPtAQtmNbkM96xtmtknMunAzeC",
+        "A2qePpGZmUm1Cj5Wuft232GZTFytmM12k5QfFPVJgfAj",
+        "6DbRMTxRXS5Gt7U4w3zwMFqrthFWrWe5ZsFEywyjHEZ2",
+        "J7SCwBH2xyU3jhrxqhKmJ45bqWC7KuYbPy8dBPKSKGpZ",
+        "HcDDZTvgegkHJpHbcWjHj41d27YE8ZidzpTxYJzH7TiC",
+        "7ApvktpXFGR3a5UvPysjGVK2jmnFS8XU8s6AitqjRcMF",
+        "3Atu9emwcFBU96HUG136E7a7yzEfDL7BXvhwxWN3Vp8Y",
+        "F7XpBC1wzEua6FcxzkhCWTT5QnzVMg9Pxato7jk7QZ1u",
+        "AMEKXKoJALcpyV5XHmuiJ4KFhSmYcPiJJ1EbMCCrV2BE",
+        "66uksB3zNXdEoSG8FPLSQJ97vJtaMCGCqPgtiwtFVJXy",
+        "3KkffhEd9HgJnTvgKiA91UL9Lm5QFCf1pfiqvzjr6XUz",
+        "4SiwTtu5aPi26DuWwSHQJ29BJuZkDb3VoaiKrjF7yGsC",
+        "AhuoEsKQGeZm2yNmS68FEVCGCNnAagaa8s7UuUxvxjPu",
+        "6M2VSp5MEwnU7TBHRoGXbUothpvvnmT3XpyZiBvSaYpT",
+        "AuvR7hmquMgfdkbLRnodDFxn6y2JfabtnJAerZ5fWTds",
+        "8XmDqKBB5yzFctD7Kt9RhtSQvru4TRVPPFTidQxNtUzs",
+        "GdjskYbUbSGLeSMw3xC81LpnVY6ZDoRtsBBnzWr7c9Dz"
+      ],
+      "evidence": [
+        "Sequential 1-to-1 transfers",
+        "Similar amounts through chain",
+        "Quick succession timing"
+      ]
+    },
+    {
+      "type": "STRUCTURING",
+      "confidence": 0.9,
+      "description": "Large amounts split into smaller chunks to avoid detection",
+      "wallets": [
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+        "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+        "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA"
+      ],
+      "evidence": [
+        "3 splitter wallets detected",
+        "Single large inbound -> Multiple smaller outbound",
+        "Common amounts (10, 25, 50 SOL) suggest manual structuring"
+      ]
+    },
+    {
+      "type": "CIRCULAR_FLOW",
+      "confidence": 0.75,
+      "description": "Funds cycle back through the network, possibly for mixing",
+      "wallets": [
+        "GAY9JzQ6eHKjCcUpGU7v17Q1Yzhz7Y7Ni7fGySu5mNxK",
+        "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+        "BBEdf6EMByiMNJrjLGH9pJzSe9z4NoMHoUrrmJWufxLe",
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS"
+      ],
+      "evidence": [
+        "Wallet appears as both sender and receiver in network",
+        "Creates audit trail confusion"
+      ]
+    },
+    {
+      "type": "CONSOLIDATION",
+      "confidence": 0.95,
+      "description": "Multiple drain wallets funnel to central collection points",
+      "wallets": [
+        "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ",
+        "BBEdf6EMByiMNJrjLGH9pJzSe9z4NoMHoUrrmJWufxLe"
+      ],
+      "evidence": [
+        "2 consolidation wallets",
+        "Receives from multiple source wallets",
+        "Holds funds before distribution"
+      ]
+    },
+    {
+      "type": "RAPID_MOVEMENT",
+      "confidence": 0.8,
+      "description": "Funds moved quickly through wallets (within hours)",
+      "wallets": [
+        "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox",
+        "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv",
+        "5PX2Px6P1zYHMArtbqVPtAQtmNbkM96xtmtknMunAzeC"
+      ],
+      "evidence": [
+        "In and out within same day",
+        "Minimal holding time",
+        "Automated behavior suspected"
+      ]
+    }
+  ],
+  "clusters": {
+    "cluster_0": [
+      "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+      "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ",
+      "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox",
+      "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv",
+      "Canz6KWqCf291RUhwyzF8rN5K6sU29t3syg1BJn7jYBX",
+      "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+      "5PX2Px6P1zYHMArtbqVPtAQtmNbkM96xtmtknMunAzeC",
+      "A2qePpGZmUm1Cj5Wuft232GZTFytmM12k5QfFPVJgfAj",
+      "6DbRMTxRXS5Gt7U4w3zwMFqrthFWrWe5ZsFEywyjHEZ2",
+      "J7SCwBH2xyU3jhrxqhKmJ45bqWC7KuYbPy8dBPKSKGpZ",
+      "HcDDZTvgegkHJpHbcWjHj41d27YE8ZidzpTxYJzH7TiC",
+      "7ApvktpXFGR3a5UvPysjGVK2jmnFS8XU8s6AitqjRcMF",
+      "GAY9JzQ6eHKjCcUpGU7v17Q1Yzhz7Y7Ni7fGySu5mNxK",
+      "3Atu9emwcFBU96HUG136E7a7yzEfDL7BXvhwxWN3Vp8Y",
+      "F7XpBC1wzEua6FcxzkhCWTT5QnzVMg9Pxato7jk7QZ1u",
+      "AMEKXKoJALcpyV5XHmuiJ4KFhSmYcPiJJ1EbMCCrV2BE",
+      "DJn1Rc2VKu88ajVpvgpawxUY4RCEgMcN3eveWtbCrgpD",
+      "66uksB3zNXdEoSG8FPLSQJ97vJtaMCGCqPgtiwtFVJXy",
+      "3KkffhEd9HgJnTvgKiA91UL9Lm5QFCf1pfiqvzjr6XUz",
+      "4SiwTtu5aPi26DuWwSHQJ29BJuZkDb3VoaiKrjF7yGsC",
+      "AhuoEsKQGeZm2yNmS68FEVCGCNnAagaa8s7UuUxvxjPu",
+      "2B3oaVoYg8HRRP81pozwggP5fnXFpqZx41pP9McWsidA",
+      "6M2VSp5MEwnU7TBHRoGXbUothpvvnmT3XpyZiBvSaYpT",
+      "BBEdf6EMByiMNJrjLGH9pJzSe9z4NoMHoUrrmJWufxLe",
+      "AuvR7hmquMgfdkbLRnodDFxn6y2JfabtnJAerZ5fWTds",
+      "8XmDqKBB5yzFctD7Kt9RhtSQvru4TRVPPFTidQxNtUzs",
+      "GdjskYbUbSGLeSMw3xC81LpnVY6ZDoRtsBBnzWr7c9Dz"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "2026-02-09T10:23:57.000Z",
+      "event": "263.00 SOL transferred",
+      "amount": 263,
+      "wallets": [
+        "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+        "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ"
+      ]
+    },
+    {
+      "date": "2026-02-09T10:44:13.000Z",
+      "event": "48.30 SOL transferred",
+      "amount": 48.3,
+      "wallets": [
+        "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ",
+        "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv"
+      ]
+    },
+    {
+      "date": "2026-02-09T10:46:33.000Z",
+      "event": "20.00 SOL transferred",
+      "amount": 20,
+      "wallets": [
+        "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv",
+        "J7SCwBH2xyU3jhrxqhKmJ45bqWC7KuYbPy8dBPKSKGpZ"
+      ]
+    },
+    {
+      "date": "2026-02-09T10:48:12.000Z",
+      "event": "10.00 SOL transferred",
+      "amount": 10.00001,
+      "wallets": [
+        "J7SCwBH2xyU3jhrxqhKmJ45bqWC7KuYbPy8dBPKSKGpZ",
+        "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t"
+      ]
+    },
+    {
+      "date": "2026-02-09T10:57:00.000Z",
+      "event": "28.28 SOL transferred",
+      "amount": 28.28,
+      "wallets": [
+        "AsgD9qS58R1nNRVos9BbJsBM3gu6pWzJSaAXepVA3Swv",
+        "5PX2Px6P1zYHMArtbqVPtAQtmNbkM96xtmtknMunAzeC"
+      ]
+    },
+    {
+      "date": "2026-02-09T10:57:42.000Z",
+      "event": "14.14 SOL transferred",
+      "amount": 14.14,
+      "wallets": [
+        "5PX2Px6P1zYHMArtbqVPtAQtmNbkM96xtmtknMunAzeC",
+        "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t"
+      ]
+    },
+    {
+      "date": "2026-02-09T16:08:00.000Z",
+      "event": "Split: 36.00 SOL transferred",
+      "amount": 36,
+      "wallets": [
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+        "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ"
+      ]
+    },
+    {
+      "date": "2026-02-10T00:48:01.000Z",
+      "event": "60.00 SOL transferred",
+      "amount": 60,
+      "wallets": [
+        "2oJMZSVDgypiFZtWF12yk9YjpcTTB5oF8k2jWMeUbGaQ",
+        "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox"
+      ]
+    },
+    {
+      "date": "2026-02-10T01:01:30.000Z",
+      "event": "20.00 SOL transferred",
+      "amount": 20,
+      "wallets": [
+        "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox",
+        "6DbRMTxRXS5Gt7U4w3zwMFqrthFWrWe5ZsFEywyjHEZ2"
+      ]
+    },
+    {
+      "date": "2026-02-10T01:03:05.000Z",
+      "event": "10.00 SOL transferred",
+      "amount": 10.00001,
+      "wallets": [
+        "6DbRMTxRXS5Gt7U4w3zwMFqrthFWrWe5ZsFEywyjHEZ2",
+        "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t"
+      ]
+    },
+    {
+      "date": "2026-02-10T01:06:24.000Z",
+      "event": "20.00 SOL transferred",
+      "amount": 20,
+      "wallets": [
+        "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox",
+        "A2qePpGZmUm1Cj5Wuft232GZTFytmM12k5QfFPVJgfAj"
+      ]
+    },
+    {
+      "date": "2026-02-10T01:09:59.000Z",
+      "event": "10.00 SOL transferred",
+      "amount": 10.000011,
+      "wallets": [
+        "A2qePpGZmUm1Cj5Wuft232GZTFytmM12k5QfFPVJgfAj",
+        "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t"
+      ]
+    },
+    {
+      "date": "2026-02-10T01:12:36.000Z",
+      "event": "19.98 SOL transferred",
+      "amount": 19.98,
+      "wallets": [
+        "59Cqm4pzrRpqMVnzZ4J3HTq5Q4GHRGNLX8SyjBSQR3ox",
+        "HcDDZTvgegkHJpHbcWjHj41d27YE8ZidzpTxYJzH7TiC"
+      ]
+    },
+    {
+      "date": "2026-02-11T09:17:50.000Z",
+      "event": "102.93 SOL transferred",
+      "amount": 102.929784277,
+      "wallets": [
+        "Canz6KWqCf291RUhwyzF8rN5K6sU29t3syg1BJn7jYBX",
+        "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds"
+      ]
+    },
+    {
+      "date": "2026-02-11T10:44:16.000Z",
+      "event": "Split: 14.00 SOL transferred",
+      "amount": 14,
+      "wallets": [
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+        "7ApvktpXFGR3a5UvPysjGVK2jmnFS8XU8s6AitqjRcMF"
+      ]
+    },
+    {
+      "date": "2026-02-11T17:01:48.000Z",
+      "event": "Split: 81.27 SOL transferred",
+      "amount": 81.27228525,
+      "wallets": [
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+        "BBEdf6EMByiMNJrjLGH9pJzSe9z4NoMHoUrrmJWufxLe"
+      ]
+    },
+    {
+      "date": "2026-02-14T12:57:40.000Z",
+      "event": "Split: 10.00 SOL transferred",
+      "amount": 10,
+      "wallets": [
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+        "F7XpBC1wzEua6FcxzkhCWTT5QnzVMg9Pxato7jk7QZ1u"
+      ]
+    },
+    {
+      "date": "2026-02-14T13:11:51.000Z",
+      "event": "27.17 SOL transferred",
+      "amount": 27.169656692000004,
+      "wallets": [
+        "GAY9JzQ6eHKjCcUpGU7v17Q1Yzhz7Y7Ni7fGySu5mNxK",
+        "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds"
+      ]
+    },
+    {
+      "date": "2026-02-14T23:01:00.000Z",
+      "event": "72.78 SOL transferred",
+      "amount": 72.78273878,
+      "wallets": [
+        "BG16WcdLpy5wpUNPUVBP7iQnfPYtSc56r1b8h9G3vjds",
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS"
+      ]
+    },
+    {
+      "date": "2026-02-14T23:01:43.000Z",
+      "event": "Split: 10.00 SOL transferred",
+      "amount": 10,
+      "wallets": [
+        "CBsX7jxYgQJ8UyVdv2ZkrAWdrqXsBLuEESYgHLx4sAzS",
+        "3Atu9emwcFBU96HUG136E7a7yzEfDL7BXvhwxWN3Vp8Y"
+      ]
+    },
+    {
+      "date": "2026-02-15T05:46:47.000Z",
+      "event": "77.30 SOL transferred",
+      "amount": 77.29674778399999,
+      "wallets": [
+        "DkGQHx1BBKQtr9pMyZgY3XZVGKjvgch6xr1Zuz2r2VJp",
+        "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe"
+      ]
+    },
+    {
+      "date": "2026-02-15T09:37:28.000Z",
+      "event": "Split: 139.00 SOL transferred",
+      "amount": 139,
+      "wallets": [
+        "9ETnxTgU3Zqg3NuuZXyoa5HmtaCkP9PWjKxcCrLoWTXe",
+        "4AV2Qzp3N4c9RfzyEbNZs2wqWfW4EwKnnxFAZCndvfGh"
+      ]
+    }
+  ],
+  "riskScore": 100,
+  "recommendations": [
+    "Layering detected - trace each hop to find endpoints",
+    "Circular flow detected - may indicate mixer usage or self-transfers",
+    "HIGH RISK: Strong indicators of illicit fund movement"
+  ]
+}

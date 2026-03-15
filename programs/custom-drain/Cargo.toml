@@ -1,0 +1,15 @@
+[package]
+name = "custom-drain"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "custom_drain"
+
+[features]
+no-entrypoint = []
+
+[dependencies]
+solana-program = "1.18"
+spl-token = { version = "4.0", features = ["no-entrypoint"] }

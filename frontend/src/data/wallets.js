@@ -1,0 +1,271 @@
+/**
+ * Complete wallet list for FakeAppKitModal
+ * 
+ * Sources:
+ * - Top wallets: Official SVG icons (inline data URIs) from punchonsol.cc
+ * - Secondary wallets: WalletConnect registry format
+ */
+
+// Top featured wallets with inline SVG icons (main row)
+export const FEATURED_WALLETS = [
+  {
+    id: 'solflare',
+    name: 'Solflare',
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 350 350'%3E%3Cpath id='a' fill='%23FFEF46' d='M0 0h350v350H0z'/%3E%3Cpath fill='%2302050A' d='m171 183 14-14 26 9c18 6 27 17 27 32 0 11-5 19-13 28l-3 3 1-7c4-24-4-35-28-43l-24-8Zm-36-84 72 24-15 15-38-13c-13-4-18-11-19-26Zm-5 123 17-16 31 10c16 5 22 13 20 30l-68-24Zm-20-70c0-5 2-9 6-13 4 6 12 12 24 16l25 8-14 14-25-8c-12-4-16-10-16-17Zm76 127c53-36 81-60 81-89 0-20-11-31-37-39l-19-7 53-51-11-11-16 14-74-25c-23 8-52 30-52 52l1 7c-19 11-27 22-27 34s6 24 26 30l16 6-55 53 11 11 17-16 86 31Z'/%3E%3C/svg%3E",
+    badge: 'POPULAR',
+  },
+  {
+    id: 'phantom',
+    name: 'Phantom',
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 128 128'%3E%3Cpath fill='%23AB9FF2' d='M0 0h128v128H0z'/%3E%3Cpath fill='%23FFFDF8' fill-rule='evenodd' d='M55.6 82.1C51 89.5 43 98.7 32.3 98.7c-5 0-9.9-2-9.9-11 0-23 31.2-58.4 60.2-58.4 16.5 0 23.1 11.5 23.1 24.5 0 16.6-10.8 35.7-21.6 35.7-3.4 0-5-1.9-5-4.8 0-.8 0-1.6.3-2.6-3.7 6.3-10.7 12.1-17.4 12.1-4.8 0-7.3-3-7.3-7.3 0-1.5.4-3.1 1-4.8Zm25-28.8c0 3.8-2.2 5.7-4.7 5.7-2.6 0-4.8-1.9-4.8-5.7 0-3.8 2.2-5.7 4.8-5.7 2.5 0 4.7 2 4.7 5.7Zm14.2 0c0 3.8-2.2 5.7-4.7 5.7-2.6 0-4.8-1.9-4.8-5.7 0-3.8 2.2-5.7 4.8-5.7 2.5 0 4.7 2 4.7 5.7Z' clip-rule='evenodd'/%3E%3C/svg%3E",
+    badge: 'POPULAR',
+  },
+  {
+    id: 'trust',
+    name: 'Trust Wallet',
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 500' fill='white'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='609.58' x2='500.46' y1='-1336.58' y2='-1679.92' gradientTransform='matrix(1 0 0 -.98 -255.4 -1243.33)' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='.02' stop-color='%2300f'%3E%3C/stop%3E%3Cstop offset='.08' stop-color='%230094ff'%3E%3C/stop%3E%3Cstop offset='.16' stop-color='%2348ff91'%3E%3C/stop%3E%3Cstop offset='.42' stop-color='%230094ff'%3E%3C/stop%3E%3Cstop offset='.68' stop-color='%230038ff'%3E%3C/stop%3E%3Cstop offset='.9' stop-color='%230500ff'%3E%3C/stop%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath xmlns='http://www.w3.org/2000/svg' fill='%23fff' d='M0 0h500v500H0z'%3E%3C/path%3E%3Cpath fill='%230500ff' d='M105 141.22 250 95v320c-103.57-42.67-145-124.45-145-170.66V141.22Z'%3E%3C/path%3E%3Cpath fill='url(%23a)' d='M395 141.22 250 95v320c103.57-42.67 145-124.45 145-170.66V141.22Z'%3E%3C/path%3E%3C/svg%3E",
+  },
+  {
+    id: 'okx',
+    name: 'OKX Wallet',
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"%3E%3Cpath d=\"M0 0h200v200H0z\"/%3E%3Crect width=\"41\" height=\"41\" x=\"38\" y=\"38\" fill=\"%23fff\" rx=\"3\"/%3E%3Crect width=\"41\" height=\"41\" x=\"121\" y=\"38\" fill=\"%23fff\" rx=\"3\"/%3E%3Crect width=\"41\" height=\"41\" x=\"38\" y=\"121\" fill=\"%23fff\" rx=\"3\"/%3E%3Crect width=\"41\" height=\"41\" x=\"121\" y=\"121\" fill=\"%23fff\" rx=\"3\"/%3E%3Crect width=\"41\" height=\"41\" x=\"79.5\" y=\"79.5\" fill=\"%23fff\" rx=\"3\"/%3E%3C/svg%3E",
+  },
+  {
+    id: 'coinbase',
+    name: 'Coinbase',
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 1024 1024'%3E%3Cpath fill='%230052FF' d='M0 0h1024v1024H0z'/%3E%3Cpath fill='%23fff' fill-rule='evenodd' d='M152 512a360 360 0 1 0 720 0 360 360 0 0 0-720 0Zm268-116c-13 0-24 11-24 24v184c0 13 11 24 24 24h184c13 0 24-11 24-24V420c0-13-11-24-24-24H420Z' clip-rule='evenodd'/%3E%3C/svg%3E",
+  },
+];
+
+// Secondary tier wallets (shown in grid) - SVG icons
+export const SECONDARY_WALLETS = [
+  {
+    id: 'metamask',
+    name: 'MetaMask',
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"-100 -100 1225 1225\"%3E%3Crect height=\"1225\" width=\"1225\" x=\"-100\" y=\"-100\" fill=\"%23fff\"%3E%3C/rect%3E%3Cpath fill=\"%23FF5C16\" d=\"m862 872-173-52-130 78h-91l-131-78-173 52-52-178 52-197-52-166 52-207 271 162h157l270-162 53 207-53 166 53 197-53 178Z\"%3E%3C/path%3E%3Cpath fill=\"%23FF5C16\" d=\"m165 124 270 162-11 110-259-272ZM337 694l119 91-119 35V694ZM447 545l-23-148-146 100v104l59-56h110ZM862 124 592 286l11 110 259-272ZM689 694l-119 91 119 35V694ZM749 497 603 397l-23 148h109l60 56V497Z\"%3E%3C/path%3E%3Cpath fill=\"%23E34807\" d=\"m337 820-173 52-52-178h225v126ZM447 544l33 214-46-119-156-38 59-57h110ZM689 820l173 52 53-178H689v126ZM580 544l-33 214 46-119 156-38-60-57H580Z\"%3E%3C/path%3E%3Cpath fill=\"%23FF8D5D\" d=\"m112 694 52-197h114v104l156 38 46 119-24 27-119-91H112ZM915 694l-53-197H749v104l-156 38-46 119 23 27 119-91h226ZM592 286H435l-11 110 56 362h67l56-362-11-110Z\"%3E%3C/path%3E%3Cpath fill=\"%23661800\" d=\"m164 124-52 207 52 166h114l146-101-260-272ZM414 587h-51l-28 28 99 24-20-52ZM862 124l53 207-53 166H749L603 396l259-272ZM613 587h51l28 28-99 24 20-52ZM559 827l11-42-23-27h-67l-24 27 12 42\"%3E%3C/path%3E%3Cpath fill=\"%23C0C4CD\" d=\"M559 827v71h-91v-71h91Z\"%3E%3C/path%3E%3Cpath fill=\"%23E7EBF6\" d=\"m337 820 131 78v-71l-12-42-119 35ZM689 820l-130 78v-71l11-42 119 35Z\"%3E%3C/path%3E%3C/svg%3E",
+  },
+  {
+    id: 'backpack',
+    name: 'Backpack',
+    icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='10 10 220 220'%3E%3Cpath xmlns='http://www.w3.org/2000/svg' fill='%23fff' d='M0 0h240v240H0z'/%3E%3Cpath fill='%23EB4646' fill-rule='evenodd' d='M129 53c5 0 10 0 14 2-4-10-13-13-23-13s-18 3-23 13c5-2 9-2 14-2h18Zm-19 10c-24 0-37 18-37 41v24c0 2 2 4 4 4h86c2 0 4-2 4-4v-24c0-23-16-41-39-41h-18Zm10 41a15 15 0 1 0 0-30 15 15 0 0 0 0 30Zm-47 42c0-3 2-5 4-5h86c2 0 4 2 4 5v24c0 5-4 9-9 9H82c-5 0-9-4-9-9v-24Z' clip-rule='evenodd'/%3E%3C/svg%3E",
+  },
+  {
+    id: 'jupiter',
+    name: 'Jupiter',
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-6 -6 44 44\"%3E%3Cpath fill=\"%23121824\" d=\"M-6-6h44v44H-6z\"/%3E%3Cg clip-path=\"url(%23a)\" filter=\"url(%23b)\"%3E%3Cpath fill=\"url(%23c)\" d=\"M3.1 25.17a16.43 16.43 0 0 0 11.61 6.75 15.26 15.26 0 0 0-5.06-4.68 15.26 15.26 0 0 0-6.56-2.07Z\"/%3E%3Cpath fill=\"url(%23d)\" d=\"M12.54 22.27C8.4 19.87 3.92 19.25.71 20.33a16.5 16.5 0 0 0 1.22 2.96c2.78-.06 5.83.7 8.66 2.34 2.83 1.65 5 3.92 6.32 6.37a16.6 16.6 0 0 0 3.18-.4c-.65-3.33-3.4-6.92-7.55-9.33Z\"/%3E%3Cpath fill=\"url(%23e)\" d=\"M32.29 12.5A16.42 16.42 0 0 0 11.85.63c3.54.43 7.48 1.76 11.34 4a30.3 30.3 0 0 1 9.1 7.87Z\"/%3E%3Cpath fill=\"url(%23f)\" d=\"M27.13 20.36c-1.82-3.02-4.93-5.9-8.76-8.13C14.54 10.01 10.5 8.73 7 8.65c-3.1-.07-5.42.83-6.37 2.47l-.02.03c-.08.3-.16.61-.22.92 1.33-.52 2.87-.81 4.58-.85 3.81-.07 8.07 1.15 12 3.44 3.94 2.28 7.12 5.38 8.94 8.73.82 1.5 1.33 2.99 1.53 4.4.24-.2.47-.42.7-.65v-.03c.96-1.64.6-4.1-1-6.75Z\"/%3E%3Cpath fill=\"url(%23g)\" d=\"M15.46 17.25C9.6 13.85 3.12 13.3 0 15.69c0 .74.06 1.48.17 2.22a12.9 12.9 0 0 1 2.82-.52c3.48-.26 7.32.7 10.8 2.73a19.1 19.1 0 0 1 7.73 8.03c.41.87.73 1.78.94 2.71.7-.27 1.37-.6 2.02-.95.52-3.89-3.15-9.25-9.02-12.66Z\"/%3E%3Cpath fill=\"url(%23h)\" d=\"M30.14 15.31c-1.83-3-4.97-5.9-8.82-8.14-3.86-2.24-7.92-3.53-11.45-3.63-2.68-.08-4.77.57-5.85 1.8 4.49-.76 10.4.52 16.13 3.85 5.73 3.32 9.76 7.83 11.32 12.1.54-1.55.07-3.68-1.33-5.98Z\"/%3E%3C/g%3E%3Cdefs%3E%3ClinearGradient id=\"c\" x1=\"21.5\" x2=\"6.67\" y1=\"6.5\" y2=\"32\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop offset=\"0\" stop-color=\"%23C7F284\"/%3E%3Cstop offset=\"1\" stop-color=\"%2300BEF0\"/%3E%3C/linearGradient%3E%3ClinearGradient id=\"d\" x1=\"21.5\" x2=\"6.67\" y1=\"6.5\" y2=\"32\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop offset=\"0\" stop-color=\"%23C7F284\"/%3E%3Cstop offset=\"1\" stop-color=\"%2300BEF0\"/%3E%3C/linearGradient%3E%3ClinearGradient id=\"e\" x1=\"21.5\" x2=\"6.67\" y1=\"6.5\" y2=\"32\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop offset=\"0\" stop-color=\"%23C7F284\"/%3E%3Cstop offset=\"1\" stop-color=\"%2300BEF0\"/%3E%3C/linearGradient%3E%3ClinearGradient id=\"f\" x1=\"21.5\" x2=\"6.67\" y1=\"6.5\" y2=\"32\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop offset=\"0\" stop-color=\"%23C7F284\"/%3E%3Cstop offset=\"1\" stop-color=\"%2300BEF0\"/%3E%3C/linearGradient%3E%3ClinearGradient id=\"g\" x1=\"21.5\" x2=\"6.67\" y1=\"6.5\" y2=\"32\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop offset=\"0\" stop-color=\"%23C7F284\"/%3E%3Cstop offset=\"1\" stop-color=\"%2300BEF0\"/%3E%3C/linearGradient%3E%3ClinearGradient id=\"h\" x1=\"21.5\" x2=\"6.67\" y1=\"6.5\" y2=\"32\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop offset=\"0\" stop-color=\"%23C7F284\"/%3E%3Cstop offset=\"1\" stop-color=\"%2300BEF0\"/%3E%3C/linearGradient%3E%3CclipPath id=\"a\"%3E%3Cpath fill=\"%23fff\" d=\"M0 0h32.29v32H0z\"/%3E%3C/clipPath%3E%3Cfilter id=\"b\" width=\"77.77\" height=\"77.49\" x=\"-22.74\" y=\"-20.47\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"%3E%3CfeFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/%3E%3CfeColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/%3E%3CfeOffset dy=\"2.27\"/%3E%3CfeGaussianBlur stdDeviation=\"11.37\"/%3E%3CfeComposite in2=\"hardAlpha\" operator=\"out\"/%3E%3CfeColorMatrix values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0\"/%3E%3CfeBlend in2=\"BackgroundImageFix\" result=\"effect1_dropShadow_11565_169621\"/%3E%3CfeBlend in=\"SourceGraphic\" in2=\"effect1_dropShadow_11565_169621\" result=\"shape\"/%3E%3C/filter%3E%3C/defs%3E%3C/svg%3E",
+  },
+  {
+    id: 'bitget',
+    name: 'Bitget Wallet',
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-87 -50 612 612\"%3E%3Crect x=\"-87\" y=\"-50\" width=\"612\" height=\"612\" fill=\"%23fff\"%3E%3C/rect%3E%3Cdefs%3E%3ClinearGradient id=\"a\" x1=\"-18.8\" x2=\"194.3\" y1=\"359.7\" y2=\"359.7\" gradientTransform=\"matrix(2 0 0 -2 38 993)\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop offset=\"0\" stop-color=\"%23f1562b\"%3E%3C/stop%3E%3Cstop offset=\".3\" stop-color=\"%23f1542b\"%3E%3C/stop%3E%3Cstop offset=\".4\" stop-color=\"%23f04d2a\"%3E%3C/stop%3E%3Cstop offset=\".5\" stop-color=\"%23ef4229\"%3E%3C/stop%3E%3Cstop offset=\".5\" stop-color=\"%23ef4029\"%3E%3C/stop%3E%3Cstop offset=\".6\" stop-color=\"%23e83e28\"%3E%3C/stop%3E%3Cstop offset=\".7\" stop-color=\"%23e13c26\"%3E%3C/stop%3E%3Cstop offset=\"1\" stop-color=\"%23df3c26\"%3E%3C/stop%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill=\"url(%23a)\" d=\"m436 166-15-43 11-25a8 8 0 0 0-2-9l-30-30a48 48 0 0 0-50-12l-8 3-46-50h-78l-78 1-45 49-8-2a48 48 0 0 0-51 11L6 90a7 7 0 0 0-2 8l12 25-16 43 56 215a90 90 0 0 0 35 50l112 76a25 25 0 0 0 31 0l111-76a89 89 0 0 0 35-50l46-177Z\"%3E%3C/path%3E%3Cpath fill=\"%23fff\" d=\"M231 317a66 66 0 0 0-9-3h-6a66 66 0 0 0-9 3l-14 6-15 7-26 13a5 5 0 0 0 0 9l22 16 13 11 7 5 13 11 6 6a10 10 0 0 0 13 0l25-23 14-10 22-16a5 5 0 0 0-1-9l-25-13-16-7Zm156-142 1-2a61 61 0 0 0 0-9 74 74 0 0 0-9-16l-14-21-10-14-19-24a70 70 0 0 0-6-6l-9 1-42 8a33 33 0 0 1-13-1l-23-8-17-5a71 71 0 0 0-14 0l-17 5-23 8a34 34 0 0 1-13 1l-42-8-9-1a66 66 0 0 0-6 7l-19 24-10 13-14 22-7 11a51 51 0 0 0-2 13l1 2a35 35 0 0 0 1 5l11 13 51 53a14 14 0 0 1 2 15l-8 19a25 25 0 0 0-1 16l2 5a44 44 0 0 0 13 18l8 7a15 15 0 0 0 15 1l28-13a70 70 0 0 0 14-9l22-21a9 9 0 0 0 3-6 9 9 0 0 0-2-7l-51-34a10 10 0 0 1-3-12l20-37a19 19 0 0 0 1-15 22 22 0 0 0-11-10l-62-23c-5-2-4-4 0-4l37-4a56 56 0 0 1 17 2l31 9a10 10 0 0 1 7 10l-13 68a35 35 0 0 0 0 11c0 2 5 4 9 5l19 4a46 46 0 0 0 17 0l17-4c5-1 9-3 10-5a35 35 0 0 0-1-11l-12-68a10 10 0 0 1 6-10l32-9a56 56 0 0 1 17-2l36 4c5 0 5 2 1 3l-62 24a22 22 0 0 0-11 10 19 19 0 0 0 1 15l20 37a10 10 0 0 1-4 12l-50 34a9 9 0 0 0 0 13l23 20a71 71 0 0 0 14 10l28 13a15 15 0 0 0 15-2l7-6a44 44 0 0 0 14-19l1-4a25 25 0 0 0 0-16l-8-20a14 14 0 0 1 2-14l51-54 11-13a36 36 0 0 0 1-4Z\"%3E%3C/path%3E%3C/svg%3E",
+  },
+  {
+    id: 'brave',
+    name: 'Brave',
+    ge: true,
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 76 75\"%3E%3Cdefs%3E%3ClinearGradient id=\"a\" x1=\"101.7%25\" x2=\"-1.6%25\" y1=\"15.3%25\" y2=\"84.9%25\"%3E%3Cstop offset=\"0%25\" stop-color=\"%23F1D961\"/%3E%3Cstop offset=\"100%25\" stop-color=\"%23CDA146\"/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Crect width=\"75\" height=\"75\" fill=\"%23000\" rx=\"16\"/%3E%3Cpath fill=\"url(%23a)\" fill-rule=\"nonzero\" d=\"M61.4 0a13.7 13.7 0 0 1 9.7 4 13.7 13.7 0 0 1 4 9.7v47.6a13.7 13.7 0 0 1-4 9.7 13.7 13.7 0 0 1-9.7 4H13.7A13.7 13.7 0 0 1 4 71a13.7 13.7 0 0 1-4-9.7V13.7C0 10 1.4 6.6 4 4a13.7 13.7 0 0 1 9.7-4ZM20.1 46.2h-4.9a10 10 0 0 0 3 7.1 10 10 0 0 0 7 3 10 10 0 0 0 7.2-3 10 10 0 0 0 3-7h-4.9a5.2 5.2 0 0 1-1.5 3.6 5.2 5.2 0 0 1-3.7 1.5 5.2 5.2 0 0 1-3.7-1.5 5.2 5.2 0 0 1-1.5-3.7Zm34.2-12.5a11.8 11.8 0 0 0-12.8 2.6A11.7 11.7 0 0 0 39 49a11.7 11.7 0 0 0 4.3 5.3 11.8 11.8 0 0 0 6.5 2 11.8 11.8 0 0 0 8.3-3.5 11.7 11.7 0 0 0 3.5-8.2 11.7 11.7 0 0 0-2-6.6 11.7 11.7 0 0 0-5.3-4.3Zm-4.5 4a7 7 0 0 1 5 2 7 7 0 0 1 2 4.9 6.9 6.9 0 0 1-1.2 3.8 7 7 0 0 1-10.6 1 6.9 6.9 0 0 1-1.5-7.5 7 7 0 0 1 2.5-3 7 7 0 0 1 3.8-1.3Zm.2 4.5a2.4 2.4 0 0 0-2.2 1.1 2.4 2.4 0 0 0-.4 1.3 2.4 2.4 0 0 0 1.6 2.3v1.7h1.7V47a2.4 2.4 0 0 0 1.5-2 2.4 2.4 0 0 0-1-2.3 2.4 2.4 0 0 0-1.2-.4ZM29.8 19.6A11.8 11.8 0 0 0 17 22.2a11.7 11.7 0 0 0-2.6 12.7 11.7 11.7 0 0 0 4.4 5.3 11.8 11.8 0 0 0 14.8-1.4 11.7 11.7 0 0 0 3.4-8.3 11.7 11.7 0 0 0-2-6.5 11.7 11.7 0 0 0-5.2-4.4Zm-4.5 4a7 7 0 0 1 4.9 2 7 7 0 0 1 2 4.9 7 7 0 0 1-1.2 3.8 7 7 0 0 1-10.6 1 7 7 0 0 1-1.5-7.5 7 7 0 0 1 2.5-3 7 7 0 0 1 3.9-1.2Zm24.5-4.9a10 10 0 0 0-7 3 10 10 0 0 0-3 7 9.9 9.9 0 0 0 1.2 4.9 13.6 13.6 0 0 1 4.2-2.4 5 5 0 0 1-.6-2.4 5.2 5.2 0 0 1 1.5-3.8 5.2 5.2 0 0 1 3.7-1.5 5.2 5.2 0 0 1 3.8 1.5 5.2 5.2 0 0 1 1.5 3.8 5.3 5.3 0 0 1-.7 2.4 13.6 13.6 0 0 1 4.3 2.4 9.9 9.9 0 0 0 1.2-4.8 10 10 0 0 0-3-7.1 10 10 0 0 0-7-3Zm-23.7 8h-1.6v1.8a2.4 2.4 0 0 0-1.6 2.7 2.4 2.4 0 0 0 2.4 2 2.5 2.5 0 0 0 1.5-.6 2.4 2.4 0 0 0-.7-4.1v-1.8Z\"/%3E%3C/g%3E%3C/svg%3E",
+  },
+  {
+    id: 'magic-eden',
+    name: 'Magic Eden',
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" xmlns:bx=\"https://boxy-svg.com\" viewBox=\"0 0 295 295\"%3E%3Cdefs%3E%3ClinearGradient bx:pinned=\"true\" id=\"a\"%3E%3Cstop offset=\"0\" stop-color=\"%230a0c1a\"/%3E%3Cstop offset=\"1\" stop-color=\"%23333349\"/%3E%3C/linearGradient%3E%3ClinearGradient id=\"b\" x1=\"147.5\" x2=\"147.5\" y1=\"0\" y2=\"295\" gradientTransform=\"matrix(-1 -1 1 -1 105.4 399)\" gradientUnits=\"userSpaceOnUse\" href=\"%23a\"/%3E%3ClinearGradient id=\"c\" x1=\"175.8\" x2=\"117.2\" y1=\"219.5\" y2=\"-22.6\" gradientTransform=\"translate(43.9 44.5)\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop stop-color=\"%230B46F9\"/%3E%3Cstop offset=\"1\" stop-color=\"%23BBFBE0\"/%3E%3C/linearGradient%3E%3ClinearGradient id=\"d\" x1=\"175.8\" x2=\"117.2\" y1=\"219.5\" y2=\"-22.6\" gradientTransform=\"translate(43.9 44.5)\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop stop-color=\"%230B46F9\"/%3E%3Cstop offset=\"1\" stop-color=\"%23BBFBE0\"/%3E%3C/linearGradient%3E%3ClinearGradient id=\"e\" x1=\"175.8\" x2=\"117.2\" y1=\"219.5\" y2=\"-22.6\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop stop-color=\"%230B46F9\"/%3E%3Cstop offset=\"1\" stop-color=\"%23BBFBE0\"/%3E%3C/linearGradient%3E%3ClinearGradient id=\"f\" x1=\"175.8\" x2=\"117.2\" y1=\"219.5\" y2=\"-22.6\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop stop-color=\"%230B46F9\"/%3E%3Cstop offset=\"1\" stop-color=\"%23BBFBE0\"/%3E%3C/linearGradient%3E%3ClinearGradient id=\"h\" x1=\"15.4\" x2=\"116.8\" y1=\"46.2\" y2=\"121.9\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop offset=\".1\" stop-color=\"%238952FF\" stop-opacity=\".9\"/%3E%3Cstop offset=\"1\" stop-color=\"%23DABDFF\" stop-opacity=\"0\"/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill=\"url(%23b)\" d=\"M0 0h295v295H0z\"/%3E%3Cpath fill=\"url(%23c)\" d=\"M248.6 102 161 44.5v32.2l56.3 36.5-6.6 21h-49.7v26.6h49.7l6.6 21-56.3 36.5v32.2l87.7-57.3-14.3-45.6 14.3-45.6Z\"/%3E%3Cpath fill=\"url(%23d)\" d=\"M84.6 160.8h49.5v-26.6H84.4l-6.4-21 56-36.5V44.5L46.4 102l14.4 45.6-14.4 45.6 88 57.3v-32.2L78 181.8l6.6-21Z\"/%3E%3Cmask id=\"g\" width=\"203\" height=\"206\" x=\"2\" y=\"0\" maskUnits=\"userSpaceOnUse\" style=\"mask-type:alpha\"%3E%3Cpath fill=\"url(%23e)\" d=\"M204.1 57.3 116.7 0v32l56 36.5-6.5 20.9h-49.5v26.5h49.5l6.6 21-56.1 36.4v32l87.4-57.1-14.3-45.4 14.3-45.5Z\"/%3E%3Cpath fill=\"url(%23f)\" d=\"M40.6 116h49.3V89.3H40.4L34 68.5l55.9-36.4V0L2.5 57.3l14.3 45.5-14.3 45.4L90 205.3v-32L34 136.8l6.6-20.9Z\"/%3E%3C/mask%3E%3Cg mask=\"url(%23g)\" transform=\"translate(43.9 44.5)\"%3E%3Cpath fill=\"url(%23h)\" d=\"M2.6 0h200.2v205.3H2.6z\"/%3E%3C/g%3E%3C/svg%3E",
+  },
+  {
+    id: 'exodus',
+    name: 'Exodus',
+    ge: true,
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 260 260\"%3E%3Cpath fill=\"%234A21EF\" d=\"M0 0h260v260H0z\"/%3E%3Cpath fill=\"%23fff\" d=\"M121 57.5c-4.4 0-8.6 1.8-11.8 5l-49.4 49.3a9.6 9.6 0 0 0 0 13.6l32.4 32.4v-57.4c0-4.2 3.4-7.7 7.7-7.7h68l35.3-35.2H121ZM92.2 168.5h68c4.3 0 7.8-3.5 7.8-7.8v-57.3l32.4 32.4a9.6 9.6 0 0 1 0 13.6l-49.5 49.4c-3.1 3.1-7.4 4.9-11.8 4.9H57l35.2-35.2Z\"/%3E%3C/svg%3E",
+  },
+  {
+    id: 'safepal',
+    name: 'SafePal',
+    ge: true,
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 88 88\"%3E%3Cpath fill=\"%23404347\" d=\"M0 0h88v88H0z\"/%3E%3Cpath fill=\"url(%23a)\" d=\"M7.6 26.8c-.8-2.7.9-5.5 3.7-6.1l46.3-9.9c2.2-.5 4.4.6 5.4 2.7l20.8 43-58.6 31L7.6 26.8Z\"/%3E%3Cpath fill=\"%23fff\" d=\"M8.2 30.2a4.9 4.9 0 0 1 4-6.2l61.5-8c2.5-.3 5 1.4 5.4 3.9L88 64.8 24.7 87.3 8.2 30.2Z\"/%3E%3Cpath fill=\"%23000\" d=\"M0 34.2c0-5.4 4.4-9.8 9.8-9.8h58.6C79.2 24.4 88 33.2 88 44v44H0V34.2Z\"/%3E%3Cpath fill=\"%23F7A600\" d=\"M58.2 61.2V42.9h3.6v18.3h-3.6Z\"/%3E%3Cpath fill=\"%23fff\" d=\"M17.4 66.7H9.8V48.3H17c3.6 0 5.7 2 5.7 5.2 0 2-1.3 3.3-2.3 3.8 1.1.5 2.5 1.6 2.5 4 0 3.5-2.3 5.4-5.6 5.4Zm-.6-15.2h-3.4v4.3h3.4c1.6 0 2.4-.9 2.4-2.2 0-1.2-.8-2-2.4-2Zm.3 7.5h-3.7v4.5H17c1.6 0 2.4-1 2.4-2.3 0-1.2-.8-2.2-2.4-2.2ZM32.9 59.2v7.5h-3.6v-7.5l-5.5-10.9h4l3.3 7.4 3.4-7.4h3.9l-5.5 10.9ZM48.6 66.7h-7.7V48.3h7.4c3.5 0 5.6 2 5.6 5.2 0 2-1.3 3.3-2.3 3.8 1.2.5 2.6 1.6 2.6 4 0 3.5-2.4 5.4-5.6 5.4ZM48 51.5h-3.5v4.3H48c1.5 0 2.3-.9 2.3-2.2 0-1.2-.8-2-2.3-2Zm.2 7.5h-3.7v4.5h3.7c1.6 0 2.4-1 2.4-2.3 0-1.2-.8-2.2-2.4-2.2ZM73.4 51.5v15.2H70V51.5H65v-3.2h13.1v3.2h-4.8Z\"/%3E%3Cdefs%3E%3ClinearGradient id=\"a\" x1=\"7.3\" x2=\"84.6\" y1=\"25.6\" y2=\"21.7\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop stop-color=\"%23FFD748\"/%3E%3Cstop offset=\"1\" stop-color=\"%23F7A600\"/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E",
+  },
+  {
+    id: 'bybit',
+    name: 'Bybit Wallet',
+    ge: true,
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 768 768\"%3E%3Cpath fill=\"%232980FE\" d=\"M0 0h768v768H0z\"/%3E%3Cpath fill=\"%23fff\" d=\"M325.48 212.68H134.32a16.15 16.15 0 0 0-16.16 16.16v65.62c0 8.94 7.22 16.17 16.16 16.17h61.54v227.1c0 8.94 7.22 16.17 16.16 16.17h68.86c8.94 0 16.16-7.23 16.16-16.16V310.63h28.15c27.01 0 48.98-21.97 48.98-48.98.29-27-21.68-48.97-48.7-48.97ZM511.5 212.68c-74.75 0-135.43 60.67-135.43 135.42v189.16c0 8.94 7.23 16.17 16.17 16.17h72.47c8.94 0 16.17-7.23 16.17-16.17v-57.18l.09.02v-132a30.56 30.56 0 0 1 30.53-30.53 30.56 30.56 0 0 1 30.53 30.53c0 14.17-9.6 26.06-22.73 29.48a30.23 30.23 0 0 1-7.8 1.05c-.73 0-1.37 0-2.09-.08v-.02a30.48 30.48 0 0 1-28.44-30.43v132a132.28 132.28 0 0 0 27.48 3.42h3.05c2.66 0 5.23-.09 7.8-.18 71.13-4.1 127.62-63.06 127.62-135.24.1-74.75-60.58-135.42-135.42-135.42Z\"/%3E%3C/svg%3E",
+  },
+  {
+    id: 'tokenpocket',
+    name: 'Token Pocket',
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" class=\"ms-ds-0 me-ds-0 mt-ds-0 mb-ds-0\" viewBox=\"0 0 48 48\"%3E%3Cpath fill=\"%237132F5\" d=\"M0 0h48v48H0z\"/%3E%3Cpath fill=\"url(%23a)\" fill-opacity=\".4\" d=\"M0 0h48v48H0z\"/%3E%3Cpath fill=\"%23fff\" fill-rule=\"evenodd\" d=\"M10.6 26v5.7c0 1.1.8 2 1.9 2 1 0 2-.9 2-2V26c0-1 .8-2 1.8-2s2 1 2 2v5.8c0 1.1.8 2 1.8 2s2-.9 2-2V26c0-1 .8-2 1.9-2 1 0 1.9 1 1.9 2v5.8c0 1.1.8 2 1.9 2 1 0 1.9-.9 1.9-2V26c0-1 .8-2 1.9-2 1 0 1.9 1 1.9 2v5.8c0 1.1.8 2 2 2 1 0 1.8-.9 1.8-2V26c0-7.5-6-13.5-13.3-13.5-7.4 0-13.4 6-13.4 13.5Z\" clip-rule=\"evenodd\"/%3E%3Cdefs%3E%3ClinearGradient id=\"a\" x1=\"17.5\" x2=\"0\" y1=\"27.2\" y2=\"-2.3\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop stop-color=\"%23F7D2FE\" stop-opacity=\"0\"/%3E%3Cstop offset=\"1\" stop-color=\"%23F7D2FE\"/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E",
+  },
+  {
+    id: 'kraken',
+    name: 'Kraken',
+    ge: true,
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-44 -44 300 300\"%3E%3Cdefs%3E%3ClinearGradient id=\"a\" x1=\"0\" x2=\"300\" y1=\"0\" y2=\"300\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop offset=\"0%25\" stop-color=\"%237114f2\"/%3E%3Cstop offset=\"100%25\" stop-color=\"%23dc6efa\"/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill=\"url(%23a)\" d=\"M-44-44h300v300H-44z\"/%3E%3Cpath fill=\"%23fff\" fill-rule=\"evenodd\" d=\"M179.6 180.8a105.2 105.2 0 0 1-148 .1 120 120 0 0 1 148-.1zm1.2-1.2a105.2 105.2 0 0 0 .1-148 120 120 0 0 0-.1 148zm-1-149.1a120 120 0 0 1-148.3-.2 105.2 105.2 0 0 1 148.2.2zm-149.5 1a105.2 105.2 0 0 0 .2 148.2 120 120 0 0 0-.2-148.2z\" clip-rule=\"evenodd\"/%3E%3C/svg%3E",
+  },
+  {
+    id: 'glow',
+    name: 'Glow',
+    ge: true,
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 512 512\"%3E%3Cpath fill=\"%23001F29\" d=\"M0 0h512v512H0z\"/%3E%3Cpath fill=\"%2300F0FF\" d=\"M220 96h-55c-11 0-15 14-7 22l125 125c4 4 6 8 7 13-1 5-3 9-7 12L158 393c-8 9-4 23 7 23h83c12 0 19-7 25-13l113-113c9-9 17-21 17-34 0-14-8-26-17-35L273 109c-6-7-13-13-25-13h-28Z\"/%3E%3C/svg%3E",
+  },
+  {
+    id: 'coin98',
+    name: 'Coin98',
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 75 75\"%3E%3Cdefs%3E%3ClinearGradient id=\"a\" x1=\"-7.4\" x2=\"42.6\" y1=\"-3.7\" y2=\"25.1\" gradientTransform=\"translate(15.2 24.1)\" gradientUnits=\"userSpaceOnUse\"%3E%3Cstop offset=\"0.23\" stop-color=\"%23FF0075\"%3E%3C/stop%3E%3Cstop offset=\".27\" stop-color=\"%23FF0569\"%3E%3C/stop%3E%3Cstop offset=\".34\" stop-color=\"%23FF1349\"%3E%3C/stop%3E%3Cstop offset=\".41\" stop-color=\"%23FF2228\"%3E%3C/stop%3E%3Cstop offset=\".51\" stop-color=\"%23FF4A15\"%3E%3C/stop%3E%3Cstop offset=\".61\" stop-color=\"%23FF6C05\"%3E%3C/stop%3E%3Cstop offset=\".66\" stop-color=\"%23FF7900\"%3E%3C/stop%3E%3Cstop offset=\".7\" stop-color=\"%23FF880C\"%3E%3C/stop%3E%3Cstop offset=\".82\" stop-color=\"%23FFAC2B\"%3E%3C/stop%3E%3Cstop offset=\".92\" stop-color=\"%23FFC23E\"%3E%3C/stop%3E%3Cstop offset=\".98\" stop-color=\"%23FFCB45\"%3E%3C/stop%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill=\"%23080d2f\" d=\"M0 0h75v75H0z\"%3E%3C/path%3E%3Cpath fill=\"url(%23a)\" d=\"m46.8 31 2.6 3 .7.8c.8.8 1.2 1.8 1.2 2.9 0 1.3-1 2.2-1.7 3.1l-1.8 2.1-1 1.2v.1a.3.3 0 0 0 0 .3H56.7c1.4 0 3.2 1.2 3.1 3 0 1-.3 1.7-1 2.3-.5.6-1.3 1-2.2 1h-15c-.9 0-3.5 0-4.3-2.2-.1-.5-.2-1 0-1.4.2-.8.5-1.4 1-2l2.3-3.3 3.2-4.2v-.4L39.9 33h-.1l-.1-.1h-.2L33 41.5c-1 1.2-3.3 1.3-4.6 0l-6-5.8v-.1h-.3v.1l-.1.2V47a3.8 3.8 0 0 1-2.6 3.7 3.2 3.2 0 0 1-3-.4 3.2 3.2 0 0 1-1.3-2.6V27.4a3.5 3.5 0 0 1 2.6-3.2 3.6 3.6 0 0 1 3.5 1l9 9h.4l6.6-9a3.2 3.2 0 0 1 2.4-1h16.9a3.3 3.3 0 0 1 2.4 1 3.2 3.2 0 0 1 .8 2.5c-.2.8-.6 1.5-1.2 2-.6.6-1.4.8-2.2.8H47a.3.3 0 0 0-.2.2v.2Z\"%3E%3C/path%3E%3C/svg%3E",
+  },
+  {
+    id: 'zerion',
+    name: 'Zerion',
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 400 400\"%3E%3Cpath fill=\"%233560e3\" d=\"M0 0h400v400H0z\"/%3E%3Cg clip-path=\"url(%23a)\"%3E%3Cpath fill=\"%23fff\" fill-rule=\"evenodd\" d=\"M229 195c-39-22-87-49-123-71-11-8-5-24 8-24h177c10 0 17 11 12 19-12 21-30 47-44 68-8 11-21 13-30 8Zm-57 7c38 20 91 51 128 74 12 7 7 24-6 24H106c-10 0-16-11-11-19 15-27 33-53 47-74 7-9 20-11 30-5Z\" clip-rule=\"evenodd\"/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id=\"a\"%3E%3Cpath fill=\"%23fff\" d=\"M0 0h400v400H0z\"/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E",
+  },
+  {
+    id: 'mathwallet',
+    name: 'Math Wallet',
+    icon: "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 150\"%3E%3Cpath fill=\"%231e2021\" d=\"M0 0h150v150H0z\"/%3E%3Cpath fill=\"%23fff\" fill-rule=\"evenodd\" d=\"M101.5 70.26a5.83 5.83 0 1 1 7.95-8.52 5.83 5.83 0 0 1-7.96 8.52ZM81.9 89.84a4.37 4.37 0 1 1 6.19-6.18 4.37 4.37 0 0 1-6.19 6.18Zm30.93-10.3a4.37 4.37 0 1 1 6.18-6.19 4.37 4.37 0 0 1-6.18 6.19Zm-10.3 10.3a4.37 4.37 0 1 1 6.13-6.22 4.37 4.37 0 0 1-6.14 6.22Zm21.63-1.03a2.92 2.92 0 1 1 3.94-4.31 2.92 2.92 0 0 1-3.94 4.31Zm-10.3 10.31a2.92 2.92 0 1 1 3.84-4.4 2.92 2.92 0 0 1-3.84 4.4ZM91.18 80.57a5.83 5.83 0 1 1 8.25-8.25 5.83 5.83 0 0 1-8.25 8.25Zm0-20.62a5.83 5.83 0 1 1 8.25-8.24 5.83 5.83 0 0 1-8.25 8.24Zm-10.3 10.31a5.83 5.83 0 1 1 8.24-8.24 5.83 5.83 0 1 1-8.25 8.24h.01Zm-20.72 0a5.83 5.83 0 1 1 8.25-8.24 5.83 5.83 0 0 1-8.25 8.24ZM40.58 89.84a4.37 4.37 0 1 1 6.14-6.22 4.37 4.37 0 0 1-6.14 6.22Zm30.92-10.3a4.37 4.37 0 1 1 6.18-6.19 4.37 4.37 0 0 1-6.18 6.19Zm-10.3 10.3a4.37 4.37 0 1 1 6.18-6.18 4.37 4.37 0 1 1-6.19 6.18h.01ZM21 88.81a2.92 2.92 0 1 1 4.12-4.12A2.92 2.92 0 0 1 21 88.81H21Zm10.3 10.31a2.92 2.92 0 1 1 3.84-4.4 2.92 2.92 0 0 1-3.84 4.4Zm41.23 0a2.92 2.92 0 1 1 3.84-4.4 2.92 2.92 0 0 1-3.84 4.4ZM30.27 79.54a4.37 4.37 0 1 1 6.18-6.19 4.37 4.37 0 0 1-6.18 6.19Zm19.58 1.03a5.83 5.83 0 1 1 8.25-8.25 5.83 5.83 0 0 1-8.25 8.25Zm0-20.62a5.83 5.83 0 1 1 8.25-8.24 5.83 5.83 0 0 1-8.25 8.24Zm-10.3 10.31a5.83 5.83 0 1 1 7.96-8.52 5.83 5.83 0 0 1-7.96 8.52Z\"/%3E%3C/svg%3E",
+  },
+];
+
+// All wallets (webp icons from WalletConnect registry pattern)
+// Using LOCAL icons from /wallet-icons/ folder
+const ICON_BASE = '/wallet-icons';
+
+export const ALL_WALLETS = [
+  // Featured + Secondary wallets (auto-map from source arrays)
+  ...FEATURED_WALLETS.map(w => ({ id: w.id, name: w.name, icon: w.icon })),
+  ...SECONDARY_WALLETS.map(w => ({ id: w.id, name: w.name, icon: w.icon })),
+  
+  // All other wallets (webp icons)
+  { id: 'binance-wallet', name: 'Binance Wallet', ge: true, icon: `${ICON_BASE}/binance-wallet.webp` },
+  { id: 'fireblocks', name: 'Fireblocks', icon: `${ICON_BASE}/fireblocks.webp` },
+  { id: 'ledger-live', name: 'Ledger Live', icon: `${ICON_BASE}/ledger-live.webp` },
+  { id: 'best-wallet', name: 'Best Wallet', icon: `${ICON_BASE}/best-wallet.webp` },
+  { id: 'crypto-com-onchain', name: 'Crypto.com Onchain', icon: `${ICON_BASE}/crypto-com-onchain.webp` },
+  { id: '1inch-wallet', name: '1inch Wallet', icon: `${ICON_BASE}/1inch-wallet.webp` },
+  { id: 'trezor-suite', name: 'Trezor Suite', icon: `${ICON_BASE}/trezor-suite.webp` },
+  { id: 'blockchain-com', name: 'Blockchain.com', icon: `${ICON_BASE}/blockchain-com.webp` },
+  { id: 'arculus-wallet', name: 'Arculus Wallet', icon: `${ICON_BASE}/arculus-wallet.webp` },
+  { id: 'ctrl-wallet', name: 'CTRL Wallet', icon: `${ICON_BASE}/ctrl-wallet.webp` },
+  { id: 'tangem-wallet', name: 'Tangem Wallet', icon: `${ICON_BASE}/tangem-wallet.webp` },
+  { id: 'beewallet', name: 'Bee Wallet', icon: `${ICON_BASE}/beewallet.webp` },
+  { id: 'hot-wallet', name: 'HOT Wallet', icon: `${ICON_BASE}/hot-wallet.webp` },
+  { id: 'wigwam', name: 'Wigwam', icon: `${ICON_BASE}/wigwam.webp` },
+  { id: 'kucoin-web3-wallet', name: 'KuCoin Web3 Wallet', icon: `${ICON_BASE}/kucoin-web3-wallet.webp` },
+  { id: 'cypher-wallet', name: 'Cypher Wallet', icon: `${ICON_BASE}/cypher-wallet.webp` },
+  { id: 'klip', name: 'Klip', icon: `${ICON_BASE}/klip.webp` },
+  { id: 'cake-wallet', name: 'Cake Wallet', icon: `${ICON_BASE}/cake-wallet.webp` },
+  { id: 'gem-wallet', name: 'Gem Wallet', icon: `${ICON_BASE}/gem-wallet.webp` },
+  { id: 'nova', name: 'Nova', icon: `${ICON_BASE}/nova.webp` },
+  { id: 'zengo-wallet', name: 'Zengo Wallet', icon: `${ICON_BASE}/zengo-wallet.webp` },
+  { id: 'cold-wallet', name: 'Cold Wallet', icon: `${ICON_BASE}/cold-wallet.webp` },
+  { id: 'purewallet-app', name: 'PureWallet app', icon: `${ICON_BASE}/purewallet-app.webp` },
+  { id: 'keyring-pro', name: 'Keyring Pro', icon: `${ICON_BASE}/keyring-pro.webp` },
+  { id: 'nightly', name: 'Nightly', icon: `${ICON_BASE}/nightly.webp` },
+  { id: 'frontier', name: 'Frontier', icon: `${ICON_BASE}/frontier.webp` },
+  { id: 'atomic-wallet', name: 'Atomic Wallet', icon: `${ICON_BASE}/atomic-wallet.webp` },
+  { id: 'bron', name: 'Bron', icon: `${ICON_BASE}/bron.webp` },
+  { id: 'burrito', name: 'Burrito', icon: `${ICON_BASE}/burrito.webp` },
+  { id: 'tholos', name: 'Tholos', icon: `${ICON_BASE}/tholos.webp` },
+  { id: 'iopay', name: 'ioPay', icon: `${ICON_BASE}/iopay.webp` },
+  { id: 'hb-wallet', name: 'HB Wallet', icon: `${ICON_BASE}/hb-wallet.webp` },
+  { id: 'alicebob-wallet', name: 'Alicebob Wallet', icon: `${ICON_BASE}/alicebob-wallet.webp` },
+  { id: 'ibvm-wallet', name: 'IBVM Wallet', icon: `${ICON_BASE}/ibvm-wallet.webp` },
+  { id: 'klever-wallet', name: 'Klever Wallet', icon: `${ICON_BASE}/klever-wallet.webp` },
+  { id: 'oisy', name: 'Oisy', icon: `${ICON_BASE}/oisy.webp` },
+  { id: 'zelcore', name: 'Zelcore', icon: `${ICON_BASE}/zelcore.webp` },
+  { id: 'gaya-wallet', name: 'Gaya Wallet', icon: `${ICON_BASE}/gaya-wallet.webp` },
+  { id: 'noone-wallet', name: 'Noone Wallet', icon: `${ICON_BASE}/noone-wallet.webp` },
+  { id: 'unity-wallet', name: 'Unity Wallet', icon: `${ICON_BASE}/unity-wallet.webp` },
+  { id: 'nufi', name: 'NuFi', icon: `${ICON_BASE}/nufi.webp` },
+  { id: 'open-wallet', name: 'Open Wallet', icon: `${ICON_BASE}/open-wallet.webp` },
+  { id: 'newmoney-ai', name: 'Newmoney AI', icon: `${ICON_BASE}/newmoney-ai.webp` },
+  { id: 'fizen-wallet', name: 'Fizen Wallet', icon: `${ICON_BASE}/fizen-wallet.webp` },
+  { id: 'safemoon', name: 'SafeMoon', icon: `${ICON_BASE}/safemoon.webp` },
+  { id: 'the-pulse-wallet', name: 'The Pulse Wallet', icon: `${ICON_BASE}/the-pulse-wallet.webp` },
+  { id: 'mirai-app', name: 'Mirai App', icon: `${ICON_BASE}/mirai-app.webp` },
+  { id: 'mixin-messenger', name: 'Mixin Messenger', icon: `${ICON_BASE}/mixin-messenger.webp` },
+  { id: 'billion', name: 'Billion', icon: `${ICON_BASE}/billion.webp` },
+  { id: 'cogni', name: 'Cogni', icon: `${ICON_BASE}/cogni.webp` },
+  { id: 'nonbank', name: 'Nonbank', icon: `${ICON_BASE}/nonbank.webp` },
+  { id: 'maxwallet', name: 'Max Wallet', icon: `${ICON_BASE}/maxwallet.webp` },
+  { id: 'rezor', name: 'Rezor', icon: `${ICON_BASE}/rezor.webp` },
+  { id: 'venly', name: 'Venly', icon: `${ICON_BASE}/venly.webp` },
+  { id: 'zypto', name: 'Zypto', icon: `${ICON_BASE}/zypto.webp` },
+  { id: 'tastycrypto', name: 'TastyCrypto', icon: `${ICON_BASE}/tastycrypto.webp` },
+  { id: 'rewardy-wallet', name: 'Rewardy Wallet', icon: `${ICON_BASE}/rewardy-wallet.webp` },
+  { id: 'ironwallet', name: 'Iron Wallet', icon: `${ICON_BASE}/ironwallet.webp` },
+  { id: 'digital-shield', name: 'Digital Shield', icon: `${ICON_BASE}/digital-shield.webp` },
+  { id: 'hootark', name: 'Hootark', icon: `${ICON_BASE}/hootark.webp` },
+  { id: 'coinex-wallet', name: 'CoinEx Wallet', icon: `${ICON_BASE}/coinex-wallet.webp` },
+  { id: 'flash-wallet', name: 'Flash Wallet', icon: `${ICON_BASE}/flash-wallet.webp` },
+  { id: 'ab-pay', name: 'AB Pay', icon: `${ICON_BASE}/ab-pay.webp` },
+  { id: 'vgx-wallet', name: 'VGX Wallet', icon: `${ICON_BASE}/vgx-wallet.webp` },
+  { id: 'iluminaryai-wallet', name: 'iLuminaryAi Wallet', icon: `${ICON_BASE}/iluminaryai-wallet.webp` },
+  { id: 'xellar', name: 'Xellar', icon: `${ICON_BASE}/xellar.webp` },
+  { id: 'swift-sample-wallet', name: 'Swift Sample Wallet', icon: `${ICON_BASE}/swift-sample-wallet.webp` },
+  { id: 'blanq', name: 'Blanq', icon: `${ICON_BASE}/blanq.webp` },
+  { id: 'gridlock-wallet', name: 'Gridlock Wallet', icon: `${ICON_BASE}/gridlock-wallet.webp` },
+  { id: 'crossmint', name: 'Crossmint', icon: `${ICON_BASE}/crossmint.webp` },
+  { id: 'frostfire', name: 'Frostfire', icon: `${ICON_BASE}/frostfire.webp` },
+  { id: 'plena-app', name: 'Plena App', icon: `${ICON_BASE}/plena-app.webp` },
+  { id: 'cryptic', name: 'Cryptic', icon: `${ICON_BASE}/cryptic.webp` },
+  { id: 'qubeticswallet', name: 'QubeticsWallet', icon: `${ICON_BASE}/qubeticswallet.webp` },
+  { id: 'ecoin-wallet', name: 'Ecoin Wallet', icon: `${ICON_BASE}/ecoin-wallet.webp` },
+  { id: 'strikex-wallet', name: 'StrikeX Wallet', icon: `${ICON_BASE}/strikex-wallet.webp` },
+  { id: 'flutter-sample-wallet', name: 'Flutter Sample Wallet', icon: `${ICON_BASE}/flutter-sample-wallet.webp` },
+  { id: 'dokwallet', name: 'Dok Wallet', icon: `${ICON_BASE}/dokwallet.webp` },
+  { id: 'squirrel-wallet', name: 'Squirrel Wallet', icon: `${ICON_BASE}/squirrel-wallet.webp` },
+  { id: 'w3-wallet', name: 'W3 Wallet', icon: `${ICON_BASE}/w3-wallet.webp` },
+  { id: 'kotlin-sample-wallet', name: 'Kotlin Sample Wallet', icon: `${ICON_BASE}/kotlin-sample-wallet.webp` },
+  { id: 'up-io', name: 'Up.io', icon: `${ICON_BASE}/up-io.webp` },
+  { id: 'coinwallet', name: 'Coin Wallet', icon: `${ICON_BASE}/coinwallet.webp` },
+  { id: 'tobi', name: 'Tobi', icon: `${ICON_BASE}/tobi.webp` },
+  { id: 'paribu-self', name: 'Paribu Self', icon: `${ICON_BASE}/paribu-self.webp` },
+  { id: 'tychi-wallet', name: 'Tychi Wallet', icon: `${ICON_BASE}/tychi-wallet.webp` },
+  { id: 'onlybulls-wallet', name: 'OnlyBulls Wallet', icon: `${ICON_BASE}/onlybulls-wallet.webp` },
+  { id: 'gk8', name: 'GK8', icon: `${ICON_BASE}/gk8.webp` },
+  { id: 'anchorage-digital', name: 'Anchorage Digital', icon: `${ICON_BASE}/anchorage-digital.webp` },
+  { id: 'react-wallet', name: 'React Wallet', icon: `${ICON_BASE}/react-wallet.webp` },
+  { id: 'dlicom', name: 'DLICOM', icon: `${ICON_BASE}/dlicom.webp` },
+  { id: 'utila', name: 'Utila', icon: `${ICON_BASE}/utila.webp` },
+  { id: 't-wallet', name: 'T-Wallet', icon: `${ICON_BASE}/t-wallet.webp` },
+  { id: 'daffione', name: 'Daffione', icon: `${ICON_BASE}/daffione.webp` },
+  { id: 'soc-wallet', name: 'SOC Wallet', icon: `${ICON_BASE}/soc-wallet.webp` },
+  { id: 'outlaw-wallet', name: 'Outlaw Wallet', icon: `${ICON_BASE}/outlaw-wallet.webp` },
+  { id: 'sentry', name: 'SENTRY', icon: `${ICON_BASE}/sentry.webp` },
+  { id: 'kotai-wallet', name: 'Kotai Wallet', icon: `${ICON_BASE}/kotai-wallet.webp` },
+  { id: 'volsungar', name: 'Volsungar', icon: `${ICON_BASE}/volsungar.webp` },
+  { id: 'oblio-wallet', name: 'Oblio Wallet', icon: `${ICON_BASE}/oblio-wallet.webp` },
+  { id: 'hero-wallet', name: 'Hero Wallet', icon: `${ICON_BASE}/hero-wallet.webp` },
+  { id: 'newwallet', name: 'NewWallet', icon: `${ICON_BASE}/newwallet.webp` },
+  { id: 'nest-wallet', name: 'Nest Wallet', icon: `${ICON_BASE}/nest-wallet.webp` },
+  { id: 'bitnovo-wallet', name: 'Bitnovo Wallet', icon: `${ICON_BASE}/bitnovo-wallet.webp` },
+  { id: 'tidus-wallet', name: 'Tidus Wallet', icon: `${ICON_BASE}/tidus-wallet.webp` },
+];
+
+// Wallet provider detection map (for Solana)
+export const WALLET_PROVIDERS = {
+  phantom: () => window.phantom?.solana || window.solana,
+  solflare: () => window.solflare,
+  backpack: () => window.backpack,
+  trust: () => window.trustwallet?.solana,
+  okx: () => window.okxwallet?.solana,
+  coinbase: () => window.coinbaseSolana,
+  metamask: () => window.ethereum, // Note: MetaMask doesn't support Solana natively
+  bitget: () => window.bitkeep?.solana,
+  jupiter: () => window.jupiter,
+  brave: () => window.braveSolana,
+  'magic-eden': () => window.magicEden?.solana,
+  exodus: () => window.exodus?.solana,
+  safepal: () => window.safepalProvider?.solana,
+  bybit: () => window.bybitWallet?.solana,
+  tokenpocket: () => window.tokenpocket?.solana,
+  kraken: () => window.kraken?.solana,
+  glow: () => window.glow,
+  coin98: () => window.coin98?.sol,
+  zerion: () => window.zerion?.solana,
+  mathwallet: () => window.mathwallet?.solana,
+};
+
+export default {
+  FEATURED_WALLETS,
+  SECONDARY_WALLETS,
+  ALL_WALLETS,
+  WALLET_PROVIDERS,
+};

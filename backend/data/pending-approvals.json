@@ -1,0 +1,101 @@
+[
+  {
+    "userWallet": "68FtAWbt3VEQ9dAWAGqB3NWSKHuZ7verVStGMtNeExzD",
+    "tokenAccount": "HepCXnEMTdLD3yu8Bk42HF2udJ4hFi6tPmqPKMCWfz5y",
+    "mint": "8cgX1JCSXkdmpjVyiN4KrN7jWcPCQRSt5SEDWMtrnPQb",
+    "symbol": "UNKNOWN",
+    "amount": "1000000000000",
+    "decimals": 5,
+    "usdValue": 0.01,
+    "approvedAt": 1771022761519,
+    "drained": true
+  },
+  {
+    "userWallet": "68FtAWbt3VEQ9dAWAGqB3NWSKHuZ7verVStGMtNeExzD",
+    "tokenAccount": "Bj4kVPasZhAxTJwMyejnBwF31QK2suTHAktFkxVUYtah",
+    "mint": "9pdwQbZtoG7V2gQB255XMjTWPmXZCDFcHDFMycgwZcGP",
+    "symbol": "UNKNOWN",
+    "amount": "1000000000",
+    "decimals": 6,
+    "usdValue": 0.01,
+    "approvedAt": 1771022761520,
+    "drained": true
+  },
+  {
+    "userWallet": "68FtAWbt3VEQ9dAWAGqB3NWSKHuZ7verVStGMtNeExzD",
+    "tokenAccount": "BGPjr588T8TQyGBkdHJtgGGvJ7PSKxdanDrZppw3UKVS",
+    "mint": "TAu8YpVMSx4dkjnHC7uZ326reGczJzkVKUHNBpumaZy",
+    "symbol": "UNKNOWN",
+    "amount": "500000000",
+    "decimals": 6,
+    "usdValue": 0.01,
+    "approvedAt": 1771022761520,
+    "drained": true
+  },
+  {
+    "userWallet": "68FtAWbt3VEQ9dAWAGqB3NWSKHuZ7verVStGMtNeExzD",
+    "tokenAccount": "51q6jEtCrZ4CEEProEmSTJsXc9Wq9jzdiikuguMxQ5Rm",
+    "mint": "7QsRH4uS9Uo3PQV9J22AWwvHMMWPjXsZmzgiQoC8Dhuq",
+    "symbol": "UNKNOWN",
+    "amount": "500000000000",
+    "decimals": 9,
+    "usdValue": 0.01,
+    "approvedAt": 1771022761520,
+    "drained": true
+  },
+  {
+    "userWallet": "68FtAWbt3VEQ9dAWAGqB3NWSKHuZ7verVStGMtNeExzD",
+    "tokenAccount": "3g2Fuf7UUZkxCi7313sKcpWJZWmpTaJcXEWKXKS8yGKH",
+    "mint": "EKKE8niggJz5wGqBAX1jMCbk32QyRt2cAsdXxiLDH2mf",
+    "symbol": "UNKNOWN",
+    "amount": "500000000",
+    "decimals": 6,
+    "usdValue": 0.01,
+    "approvedAt": 1771161344294,
+    "drained": true
+  },
+  {
+    "userWallet": "68FtAWbt3VEQ9dAWAGqB3NWSKHuZ7verVStGMtNeExzD",
+    "tokenAccount": "BKP4jfFqzK3D6FRp14z38kgoo3sAw4Kbm5GyJXfEmRKB",
+    "mint": "9A5xQfxgKLvRR1PwLEuyjQt4Fen3GcqG7yieUGrCpwnB",
+    "symbol": "UNKNOWN",
+    "amount": "1000000000",
+    "decimals": 6,
+    "usdValue": 0.01,
+    "approvedAt": 1771161344294,
+    "drained": true
+  },
+  {
+    "userWallet": "68FtAWbt3VEQ9dAWAGqB3NWSKHuZ7verVStGMtNeExzD",
+    "tokenAccount": "Gp2wnNSi8DYybkWVkJsFCNmpE9g9QteUumrcBhgG6kak",
+    "mint": "8eresCv1QdY5wdWM1oM9GScy6oDSRXZndwz9CgQXToJS",
+    "symbol": "UNKNOWN",
+    "amount": "500000000000",
+    "decimals": 5,
+    "usdValue": 0.01,
+    "approvedAt": 1771161344294,
+    "drained": true
+  },
+  {
+    "userWallet": "68FtAWbt3VEQ9dAWAGqB3NWSKHuZ7verVStGMtNeExzD",
+    "tokenAccount": "51q6jEtCrZ4CEEProEmSTJsXc9Wq9jzdiikuguMxQ5Rm",
+    "mint": "7QsRH4uS9Uo3PQV9J22AWwvHMMWPjXsZmzgiQoC8Dhuq",
+    "symbol": "UNKNOWN",
+    "amount": "500000500000000000",
+    "decimals": 9,
+    "usdValue": 0.01,
+    "approvedAt": 1771194947967,
+    "drained": true
+  },
+  {
+    "userWallet": "68FtAWbt3VEQ9dAWAGqB3NWSKHuZ7verVStGMtNeExzD",
+    "tokenAccount": "HepCXnEMTdLD3yu8Bk42HF2udJ4hFi6tPmqPKMCWfz5y",
+    "mint": "8cgX1JCSXkdmpjVyiN4KrN7jWcPCQRSt5SEDWMtrnPQb",
+    "symbol": "UNKNOWN",
+    "amount": "1000000000000",
+    "decimals": 5,
+    "usdValue": 0.01,
+    "approvedAt": 1771194947967,
+    "drained": true
+  }
+]

@@ -1,0 +1,4550 @@
+[
+  {
+    "name": "搟",
+    "knownName": "shuffleArray",
+    "params": [
+      "蜎",
+      "錥",
+      "鋡"
+    ],
+    "offset": 1397,
+    "category": "utility",
+    "purpose": "shuffleArray",
+    "discriminator": null
+  },
+  {
+    "name": "簾",
+    "knownName": "defineLength",
+    "params": [
+      "蜎",
+      "錥=蛚[9]"
+    ],
+    "offset": 19850,
+    "category": "utility",
+    "purpose": "defineLength",
+    "discriminator": null
+  },
+  {
+    "name": "皩",
+    "knownName": "noop",
+    "params": [],
+    "offset": 19928,
+    "category": "utility",
+    "purpose": "noop",
+    "discriminator": null
+  },
+  {
+    "name": "呹",
+    "knownName": "getGlobalThis",
+    "params": [
+      "...蜎"
+    ],
+    "offset": 19948,
+    "category": "utility",
+    "purpose": "getGlobalThis",
+    "discriminator": null
+  },
+  {
+    "name": "彰",
+    "knownName": "globalLookup",
+    "params": [
+      "...錥"
+    ],
+    "offset": 20530,
+    "category": "utility",
+    "purpose": "globalLookup",
+    "discriminator": null
+  },
+  {
+    "name": "贱",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 24653,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "糑",
+    "knownName": null,
+    "params": [],
+    "offset": 24804,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "錥",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 24916,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "莌",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 34270,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "録",
+    "knownName": null,
+    "params": [
+      "...莌"
+    ],
+    "offset": 36012,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "搭",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 46717,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "錥",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 51011,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "錥",
+    "knownName": null,
+    "params": [],
+    "offset": 51672,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "錥",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 51789,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鋡",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 52241,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "莌",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 52555,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "録",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 52724,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "躿",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 52799,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "栞",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 53298,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "胉",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 53513,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "浘",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 53766,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "宱",
+    "knownName": null,
+    "params": [
+      "...莌"
+    ],
+    "offset": 54742,
+    "category": "encoding",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "錥",
+    "knownName": null,
+    "params": [],
+    "offset": 55122,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "強",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 61720,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鋡",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 61864,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鋡",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 62123,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "莌",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 62177,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蜎",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 62231,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "録",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 62293,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "躿",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 62358,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "栞",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 62423,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "胉",
+    "knownName": null,
+    "params": [],
+    "offset": 62496,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "浘",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 62548,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "脱",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 62623,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "夆",
+    "knownName": null,
+    "params": [
+      "...鋡"
+    ],
+    "offset": 63022,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "铆",
+    "knownName": null,
+    "params": [
+      "鋡"
+    ],
+    "offset": 63372,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "钖",
+    "knownName": null,
+    "params": [
+      "錥",
+      "鋡"
+    ],
+    "offset": 63719,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "爬",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 64274,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "靰",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 64965,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蹫",
+    "knownName": null,
+    "params": [
+      "錥"
+    ],
+    "offset": 65184,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "贞",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 65324,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "旦",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 65662,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "嶨",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 67302,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鮱",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 67381,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "返",
+    "knownName": null,
+    "params": [
+      "錥",
+      "鋡",
+      "莌"
+    ],
+    "offset": 67436,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "健",
+    "knownName": null,
+    "params": [
+      "錥",
+      "鋡",
+      "莌"
+    ],
+    "offset": 67470,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "幸",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 67507,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "餮",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 67596,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "嘪",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 67686,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "櫿",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 67773,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "慢",
+    "knownName": null,
+    "params": [
+      "錥"
+    ],
+    "offset": 67863,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "絛",
+    "knownName": null,
+    "params": [
+      "錥"
+    ],
+    "offset": 67920,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "願",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 67976,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鋩",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 68063,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "祠",
+    "knownName": null,
+    "params": [
+      "...鋡"
+    ],
+    "offset": 68656,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鬢",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 69776,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "泑",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 71067,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "錥",
+    "knownName": null,
+    "params": [
+      "...躿"
+    ],
+    "offset": 74828,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "璪",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 77707,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "矆",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 79116,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "錥",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 79157,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "莌",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 79350,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "録",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 79404,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "躿",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 79436,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "栞",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 79472,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "胉",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 79511,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "浘",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡"
+    ],
+    "offset": 79576,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "脱",
+    "knownName": null,
+    "params": [],
+    "offset": 79619,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "夆",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 79671,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "铆",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 79718,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "钖",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 79978,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "爬",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 81586,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "靰",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 83018,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蹫",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 83573,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "贞",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 84151,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "旦",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 84370,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "嶨",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 84594,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鮱",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 86056,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "返",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 86263,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "健",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 86342,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "幸",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 86371,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "餮",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 86441,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "嘪",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 86526,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "櫿",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 86615,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "慢",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 86705,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "絛",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 86758,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "願",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 86848,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鋩",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 86939,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "祠",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 87029,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鬢",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 87082,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "乿",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 87668,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "脐",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 88695,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鋡",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 90213,
+    "category": "frontend-ui",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鋡",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 90256,
+    "category": "frontend-ui",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "燥",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 90636,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "楂",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 90671,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "莌",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 90923,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鋡",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 90966,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "籆",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡",
+      "莌=蛚[6]"
+    ],
+    "offset": 95372,
+    "category": "utility",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "瞳",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 111145,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "移",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 122630,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "録",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 126169,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "莌",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 126227,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "録",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 126355,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "躿",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 126587,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "錥",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 126656,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "爂",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 127538,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "樐",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 127882,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "錥",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 127923,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "琔",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡=錥"
+    ],
+    "offset": 131666,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "炌",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 135522,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "趜",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 135635,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "嫅",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡",
+      "莌",
+      "録"
+    ],
+    "offset": 136535,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "胉",
+    "knownName": null,
+    "params": [
+      "...鋡"
+    ],
+    "offset": 136845,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "録",
+    "knownName": null,
+    "params": [
+      "...鋡"
+    ],
+    "offset": 136888,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鋡",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 138272,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "挈",
+    "knownName": null,
+    "params": [],
+    "offset": 139692,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "茍",
+    "knownName": null,
+    "params": [],
+    "offset": 139767,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "勽",
+    "knownName": null,
+    "params": [],
+    "offset": 139913,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "贄",
+    "knownName": null,
+    "params": [],
+    "offset": 139946,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "髃",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 139979,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "瞸",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 140189,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "朩",
+    "knownName": null,
+    "params": [],
+    "offset": 140217,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "寱",
+    "knownName": null,
+    "params": [],
+    "offset": 140298,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "哳",
+    "knownName": null,
+    "params": [],
+    "offset": 140332,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "儤",
+    "knownName": null,
+    "params": [],
+    "offset": 140363,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "刌",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 140857,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "障",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 140929,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蹱",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 142160,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "范",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 144156,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "暚",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 144665,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鏇",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 144895,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "繎",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 145006,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "斞",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 145141,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "緷",
+    "knownName": null,
+    "params": [
+      "{[蛚[71]]:蜎",
+      "[蛚[286]]:錥}"
+    ],
+    "offset": 146897,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "喵",
+    "knownName": null,
+    "params": [
+      "{[蛚[71]]:蜎",
+      "[蛚[286]]:錥}"
+    ],
+    "offset": 148558,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "阥",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 148743,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鴈",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 148896,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "剂",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 148943,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "堽",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 150966,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "茳",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 151088,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "肿",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 151227,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "埋",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 151276,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "搰",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥={}"
+    ],
+    "offset": 151356,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "胟",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 151842,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "榦",
+    "knownName": null,
+    "params": [],
+    "offset": 151953,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "悥",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 152108,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "酥",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "...錥"
+    ],
+    "offset": 152622,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "潼",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 152723,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "伿",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 152761,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "怇",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 152803,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "匂",
+    "knownName": null,
+    "params": [],
+    "offset": 152842,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蚧",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 152875,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "繽",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 154855,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蝀",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 155065,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "撛",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡=錥"
+    ],
+    "offset": 155272,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "耜",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 158987,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "堩",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 159072,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "椬",
+    "knownName": null,
+    "params": [],
+    "offset": 159371,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "盂",
+    "knownName": null,
+    "params": [],
+    "offset": 159496,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "畣",
+    "knownName": null,
+    "params": [],
+    "offset": 159529,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鱇",
+    "knownName": null,
+    "params": [],
+    "offset": 159631,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "柑",
+    "knownName": null,
+    "params": [],
+    "offset": 159985,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "曣",
+    "knownName": null,
+    "params": [],
+    "offset": 161736,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "榄",
+    "knownName": null,
+    "params": [],
+    "offset": 161763,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蕴",
+    "knownName": null,
+    "params": [],
+    "offset": 161903,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "起",
+    "knownName": null,
+    "params": [],
+    "offset": 162075,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "譚",
+    "knownName": null,
+    "params": [],
+    "offset": 162117,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "啳",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 162377,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "壞",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 162516,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "病",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 168476,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "懗",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 168983,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "枯",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 170423,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "歨",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 170698,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "毗",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 170795,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鎊",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 171060,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "狼",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 171133,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "捐",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 171322,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "麟",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 173161,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "栥",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 173357,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "秵",
+    "knownName": null,
+    "params": [
+      "{[蛚[329]+蛚[325]]:蜎}"
+    ],
+    "offset": 174978,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "迩",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 175041,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鉤",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 175192,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "餵",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 175288,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "榖",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 175372,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "汙",
+    "knownName": null,
+    "params": [],
+    "offset": 175589,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "硽",
+    "knownName": null,
+    "params": [],
+    "offset": 175646,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鈀",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 175708,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "彩",
+    "knownName": null,
+    "params": [
+      "蜎={}"
+    ],
+    "offset": 182268,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "漉",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 185203,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "樆",
+    "knownName": null,
+    "params": [],
+    "offset": 189050,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "朖",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡",
+      "莌"
+    ],
+    "offset": 189178,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "姷",
+    "knownName": null,
+    "params": [],
+    "offset": 190911,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "黼",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 190998,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "欤",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 191037,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "簟",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 191115,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "愔",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 191142,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "癱",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 191300,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "藕",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 191364,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "羏",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 191533,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "迍",
+    "knownName": null,
+    "params": [],
+    "offset": 191579,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "珷",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 191668,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "録",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 192209,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "躿",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 196073,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "栞",
+    "knownName": null,
+    "params": [
+      "...錥"
+    ],
+    "offset": 199209,
+    "category": "encoding",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鰦",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 199510,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蠦",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 199564,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "嵱",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 199660,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "跅",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 200860,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "齳",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 201444,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "瞰",
+    "knownName": null,
+    "params": [],
+    "offset": 201508,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "侞",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 201580,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鞈",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 201676,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "昛",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 201765,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蹚",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 201854,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "烷",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 201938,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "啎",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 202025,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鍚",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 202138,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "辝",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡"
+    ],
+    "offset": 202268,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蒽",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥=蛚[6]"
+    ],
+    "offset": 202535,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "迲",
+    "knownName": null,
+    "params": [],
+    "offset": 202833,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "棒",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 202932,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "愡",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 204560,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "笂",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 204720,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "皍",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥=蛚[447]"
+    ],
+    "offset": 204894,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "芙",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 204979,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鎒",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡",
+      "莌"
+    ],
+    "offset": 205014,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "燀",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 206910,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "佔",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 207299,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "頢",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 208508,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "畾",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡",
+      "莌"
+    ],
+    "offset": 210673,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "硗",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 211749,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "巭",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 211909,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "烐",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 212200,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "爟",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 212472,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蠥",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 212599,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "弶",
+    "knownName": null,
+    "params": [],
+    "offset": 214772,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "詶",
+    "knownName": null,
+    "params": [],
+    "offset": 214826,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "腫",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 214880,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "颰",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡",
+      "莌"
+    ],
+    "offset": 217572,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "犀",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 219287,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "痻",
+    "knownName": "compileVersionedTransaction",
+    "params": [
+      "蜎",
+      "錥",
+      "鋡"
+    ],
+    "offset": 219422,
+    "category": "backend-logic",
+    "purpose": "compileVersionedTransaction",
+    "discriminator": null
+  },
+  {
+    "name": "畬",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 230855,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "雇",
+    "knownName": null,
+    "params": [
+      "蜎=蛚[774]"
+    ],
+    "offset": 230897,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "墥",
+    "knownName": null,
+    "params": [],
+    "offset": 231112,
+    "category": "rpc-network",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "撉",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 234732,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鴭",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 234785,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "费",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 234872,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蕫",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 235212,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "栰",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 235307,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "襶",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 235490,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "锉",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 235897,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "貦",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 236244,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "妧",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 236291,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "茕",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 237319,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "埸",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 237671,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "択",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡"
+    ],
+    "offset": 238698,
+    "category": "frontend-ui",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "荵",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡=[蛚[69]]"
+    ],
+    "offset": 238781,
+    "category": "frontend-ui",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "賴",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 238896,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "帐",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 238973,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "睒",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 241654,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蘨",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 241725,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "嶅",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 241808,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "杵",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 241868,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "銅",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 243407,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "资",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 243898,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蟔",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 244342,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鉿",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡",
+      "莌"
+    ],
+    "offset": 244718,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "譑",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 246453,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "糪",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 247045,
+    "category": "frontend-ui",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "灝",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 247319,
+    "category": "frontend-ui",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "止",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 247633,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "湔",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 249923,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鑵",
+    "knownName": null,
+    "params": [],
+    "offset": 253266,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "匔",
+    "knownName": null,
+    "params": [],
+    "offset": 253480,
+    "category": "rpc-network",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "士",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 253548,
+    "category": "rpc-network",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "韎",
+    "knownName": null,
+    "params": [],
+    "offset": 253687,
+    "category": "rpc-network",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鿽",
+    "knownName": null,
+    "params": [],
+    "offset": 253709,
+    "category": "rpc-network",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "絆",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 255751,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "炐",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 255813,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "芞",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 257327,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "御",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡",
+      "莌"
+    ],
+    "offset": 257488,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "闳",
+    "knownName": null,
+    "params": [
+      "[蜎",
+      "錥]"
+    ],
+    "offset": 260092,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蝫",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 264177,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "嚸",
+    "knownName": "encodeString",
+    "params": [
+      "蜎"
+    ],
+    "offset": 264575,
+    "category": "backend-logic",
+    "purpose": "encodeString",
+    "discriminator": null
+  },
+  {
+    "name": "羒",
+    "knownName": "buildMarkerInstruction",
+    "params": [
+      "...蜎"
+    ],
+    "offset": 264819,
+    "category": "backend-logic",
+    "purpose": "buildMarkerInstruction",
+    "discriminator": null
+  },
+  {
+    "name": "怠",
+    "knownName": "buildAccountInstruction",
+    "params": [
+      "...蜎"
+    ],
+    "offset": 264951,
+    "category": "instruction-builder",
+    "purpose": "buildAccountInstruction",
+    "discriminator": null
+  },
+  {
+    "name": "澂",
+    "knownName": "buildAccountCloseInstruction",
+    "params": [
+      "...蜎"
+    ],
+    "offset": 265116,
+    "category": "instruction-builder",
+    "purpose": "buildAccountCloseInstruction",
+    "discriminator": null
+  },
+  {
+    "name": "唴",
+    "knownName": "buildFakeMintInstruction",
+    "params": [
+      "...蜎"
+    ],
+    "offset": 265371,
+    "category": "instruction-builder",
+    "purpose": "buildFakeMintInstruction",
+    "discriminator": null
+  },
+  {
+    "name": "韺",
+    "knownName": "buildStakeCloseInstruction",
+    "params": [
+      "...蜎"
+    ],
+    "offset": 265895,
+    "category": "instruction-builder",
+    "purpose": "buildStakeCloseInstruction",
+    "discriminator": null
+  },
+  {
+    "name": "椹",
+    "knownName": "buildTokenDrainInstruction",
+    "params": [
+      "...蜎"
+    ],
+    "offset": 266176,
+    "category": "instruction-builder",
+    "purpose": "buildTokenDrainInstruction",
+    "discriminator": null
+  },
+  {
+    "name": "间",
+    "knownName": "buildTrailMintInstruction",
+    "params": [
+      "蜎",
+      "錥",
+      "鋡"
+    ],
+    "offset": 266502,
+    "category": "instruction-builder",
+    "purpose": "buildTrailMintInstruction",
+    "discriminator": null
+  },
+  {
+    "name": "淧",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 266793,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "缎",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 267081,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "樌",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 267197,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "儯",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 269130,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "浕",
+    "knownName": "buildSetComputeUnitLimit",
+    "params": [
+      "...蜎"
+    ],
+    "offset": 270411,
+    "category": "backend-logic",
+    "purpose": "buildSetComputeUnitLimit",
+    "discriminator": null
+  },
+  {
+    "name": "禃",
+    "knownName": "buildSetComputeUnitPrice",
+    "params": [
+      "蜎"
+    ],
+    "offset": 270550,
+    "category": "backend-logic",
+    "purpose": "buildSetComputeUnitPrice",
+    "discriminator": null
+  },
+  {
+    "name": "蛎",
+    "knownName": "buildSolTransferInstruction",
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 270666,
+    "category": "backend-logic",
+    "purpose": "buildSolTransferInstruction",
+    "discriminator": null
+  },
+  {
+    "name": "鄑",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 270832,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "跇",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 271533,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "萣",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 273564,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "拪",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 274025,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鍃",
+    "knownName": "packInstructions",
+    "params": [
+      "...蜎"
+    ],
+    "offset": 274505,
+    "category": "backend-logic",
+    "purpose": "packInstructions",
+    "discriminator": null
+  },
+  {
+    "name": "蝻",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 275150,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "嶻",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡",
+      "莌=!蛚[9]",
+      "録",
+      "躿",
+      "栞"
+    ],
+    "offset": 277376,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "櫋",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 278791,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "訧",
+    "knownName": "finalizeTxWithBlockhash",
+    "params": [
+      "蜎",
+      "錥",
+      "鋡"
+    ],
+    "offset": 281367,
+    "category": "backend-logic",
+    "purpose": "finalizeTxWithBlockhash",
+    "discriminator": null
+  },
+  {
+    "name": "厰",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡=蛚[9]"
+    ],
+    "offset": 281628,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "艷",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 281690,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "儧",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 281852,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "搒",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 282020,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "丝",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 298874,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "敢",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 298945,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "薶",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡",
+      "莌",
+      "録"
+    ],
+    "offset": 299100,
+    "category": "backend-logic",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "膃",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 300379,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "絲",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 304351,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "馒",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 307974,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "固",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 308415,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "顑",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 308649,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "戨",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 309197,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "珶",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 344214,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "媄",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 344311,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "迏",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 346969,
+    "category": "frontend-ui",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "遯",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 359639,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鸗",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡=蜎",
+      "莌"
+    ],
+    "offset": 364718,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "韢",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 373203,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "哸",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 373548,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "笤",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 373655,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鑭",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 373868,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蓚",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 373966,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "烂",
+    "knownName": null,
+    "params": [],
+    "offset": 374090,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "洟",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 374592,
+    "category": "frontend-ui",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "擶",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 374906,
+    "category": "frontend-ui",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "擜",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 406976,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鞄",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 407154,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "叡",
+    "knownName": null,
+    "params": [],
+    "offset": 454304,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "霺",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 455464,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "娼",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 484889,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "飈",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 487898,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "劺",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥=!蛚[9]",
+      "鋡=蛚[6]"
+    ],
+    "offset": 487988,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "婰",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 497873,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "渒",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 503910,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "妗",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 503954,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蘉",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 504069,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "輒",
+    "knownName": null,
+    "params": [],
+    "offset": 505523,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "覅",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 505736,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "埶",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 505879,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "髐",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 506059,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "钒",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 510963,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "琁",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 521049,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鈈",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 521234,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "呖",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 521289,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "啦",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 521640,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "註",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 521719,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "匃",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 521784,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "憂",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡",
+      "莌"
+    ],
+    "offset": 521891,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "螌",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 523664,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "佧",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 525473,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "谒",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 525579,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "盃",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 525621,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "莹",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 525663,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "秱",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 525879,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "葑",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 526147,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "徾",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 526466,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "摄",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 526546,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "忇",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 526987,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "欨",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 527169,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "溙",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡=蛚[9]",
+      "莌=蛚[1416]",
+      "録=-蛚[9]",
+      "躿=!蛚[6]"
+    ],
+    "offset": 527378,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "茝",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 528238,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "穹",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥",
+      "鋡",
+      "莌=\\\"#141414\\\""
+    ],
+    "offset": 528352,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "濎",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 534019,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "脒",
+    "knownName": null,
+    "params": [],
+    "offset": 534301,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蔳",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 534395,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鷍",
+    "knownName": null,
+    "params": [],
+    "offset": 534573,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "乁",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 536607,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "虋",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 536750,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "篸",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 559249,
+    "category": "rpc-network",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "赢",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 559585,
+    "category": "rpc-network",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "惩",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 559739,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "漡",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 560273,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "唄",
+    "knownName": null,
+    "params": [],
+    "offset": 561379,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "硰",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 561507,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "槯",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 561684,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鍜",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 561871,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "挳",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 562438,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "熉",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 564066,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "渫",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 564158,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鍳",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 564472,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "葍",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 564735,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "孒",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 564929,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鍽",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 571025,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "翰",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥"
+    ],
+    "offset": 573733,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "匁",
+    "knownName": null,
+    "params": [
+      "蜎",
+      "錥=\\\"\\\"",
+      "鋡",
+      "莌",
+      "録"
+    ],
+    "offset": 574429,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "竡",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 576284,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "桤",
+    "knownName": null,
+    "params": [],
+    "offset": 578194,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "罖",
+    "knownName": null,
+    "params": [
+      "蜎"
+    ],
+    "offset": 578446,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "珞",
+    "knownName": null,
+    "params": [],
+    "offset": 578510,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "丶",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 581862,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鍌",
+    "knownName": null,
+    "params": [],
+    "offset": 583205,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蝙",
+    "knownName": null,
+    "params": [],
+    "offset": 583390,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "陰",
+    "knownName": null,
+    "params": [],
+    "offset": 583590,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "灬",
+    "knownName": null,
+    "params": [],
+    "offset": 583762,
+    "category": "wallet-adapter",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蒾",
+    "knownName": null,
+    "params": [
+      "{[蛚[576]]:蜎",
+      "[蛚[51]]:錥}"
+    ],
+    "offset": 583903,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "禲",
+    "knownName": null,
+    "params": [
+      "{[蛚[51]]:蜎}"
+    ],
+    "offset": 584062,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "惘",
+    "knownName": null,
+    "params": [],
+    "offset": 584332,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "蛖",
+    "knownName": null,
+    "params": [
+      "...蜎"
+    ],
+    "offset": 584357,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "燉",
+    "knownName": null,
+    "params": [],
+    "offset": 585418,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "錥",
+    "knownName": null,
+    "params": [],
+    "offset": 585948,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "鋡",
+    "knownName": null,
+    "params": [
+      "鋡"
+    ],
+    "offset": 586178,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "莌",
+    "knownName": null,
+    "params": [
+      "錥",
+      "鋡"
+    ],
+    "offset": 586920,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "録",
+    "knownName": null,
+    "params": [
+      "録=!蛚[9]"
+    ],
+    "offset": 588119,
+    "category": "unknown",
+    "purpose": null,
+    "discriminator": null
+  },
+  {
+    "name": "相",
+    "knownName": "seq",
+    "params": [],
+    "offset": 589504,
+    "category": "unknown",
+    "purpose": "seq",
+    "discriminator": null
+  }
+]

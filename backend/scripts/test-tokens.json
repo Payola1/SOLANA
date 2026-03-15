@@ -1,0 +1,31 @@
+{
+  "wallet": "6YdgzBTZwskaWfyfsuWEf1orvV3KGYp2PZKAtShwnRxU",
+  "authority": "5Rs4K21t6UNHjeqjp1qNQ1VGVE6wTckrHbqyN5PH1eoa",
+  "tokens": [
+    {
+      "name": "Fake USDC",
+      "symbol": "fUSDC",
+      "mint": "5zhAYo4KDfic7ZWDQrkFqZ3L4uEFnXfF4KMxZQgiXQK2",
+      "tokenAccount": "5vZnmcgNV64V2ne5dUV5hvBtR4j4WFY8EwQepmkskt2e",
+      "amount": 1000,
+      "decimals": 6
+    },
+    {
+      "name": "Fake BONK",
+      "symbol": "fBONK",
+      "mint": "5QfHz7xtzMqs7gv1egqLWHi2HiickRJuJ1zmgAuLYxiJ",
+      "tokenAccount": "684Se43v7u74YuEMS2Gp55JUAuNuxdxpSgdUKvS27i8q",
+      "amount": 10000000,
+      "decimals": 5
+    },
+    {
+      "name": "Fake JUP",
+      "symbol": "fJUP",
+      "mint": "DQAa9CTGm8sSBCdQYwN9PFxqnDGu79H4KQfpG6Rtxzdb",
+      "tokenAccount": "34qKTrDU3gCib2K2rW38dswYPvrnHLKne8BigoHexnP3",
+      "amount": 500,
+      "decimals": 6
+    }
+  ],
+  "createdAt": "2026-02-20T11:38:32.690Z"
+}
